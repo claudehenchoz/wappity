@@ -1,7 +1,7 @@
 # rps-games
 
 <!-- library:start -->
-**Latest thread:** [#408 · 14 Nov 2026](library/weeks/2026-11-14-408.md) — Queen's Domain, The Legend of Zelda: Ocarina of Time, Cyberpunk 2077, Control Resonant, Euro Truck Simulator 2
+**Latest thread:** [#409 · 21 Nov 2026](library/weeks/2026-11-21-409.md) — 
 
 **Library:** [Last 3 months](library/last-3-months.md) · [All weeks](library/index.md)
 
