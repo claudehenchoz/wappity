@@ -189,7 +189,8 @@ Reruns are cheap and safe:
 - **Downloaded pages:** `data/raw/` keeps the downloaded HTML, so RPS is fetched once per thread.
   Delete the thread's files there to fetch again, for example after more comments are posted.
 - **Model results:** saved per model and comment, so a rerun only sends comments that are new
-  or failed last time. A failed batch is reported, and the thread is not added to the library
+  or failed last time. Comments in a failed batch, or that the model skipped, are retried twice
+  within the same run. If any are still missing, the thread is not added to the library
   until every comment has been extracted, so the next run retries it instead of publishing a
   partial or empty week.
 - **Title matches:** `data/aliases.json` stores every resolved title and is shared across threads,

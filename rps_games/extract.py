@@ -87,22 +87,28 @@ def extract(
     effort: str = "low",
     batch_chars: int = 12000,
     workers: int = 4,
+    rounds: int = 3,
 ) -> dict[str, list[Mention]]:
     """Return {comment_id: [Mention, ...]}. Cached per (model, comment_id) in cache_path."""
     cache: dict = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     done: dict = cache.setdefault(model, {})
-    todo = [c for c in comments if c.id not in done]
     by_id = {c.id: c for c in comments}
 
-    if todo:
-        batches = _batches(todo, batch_chars)
-        print(f"extracting {len(todo)} comments in {len(batches)} batches with {model}", file=sys.stderr)
+    def run(batch: list[Comment]) -> tuple[list[Comment], BatchResult | Exception]:
+        try:
+            return batch, _call(model, effort, _render(batch, by_id))
+        except Exception as e:  # keep going; leftovers are retried below and on the next run
+            return batch, e
 
-        def run(batch: list[Comment]) -> tuple[list[Comment], BatchResult | Exception]:
-            try:
-                return batch, _call(model, effort, _render(batch, by_id))
-            except Exception as e:  # keep going; failed batches are retried on next run
-                return batch, e
+    # The model occasionally drops a comment id or a batch fails; retry the leftovers in-process,
+    # since the cache isn't kept between GitHub Actions runs.
+    for attempt in range(rounds):
+        todo = [c for c in comments if c.id not in done]
+        if not todo:
+            break
+        batches = _batches(todo, batch_chars)
+        what = "extracting" if attempt == 0 else "retrying"
+        print(f"{what} {len(todo)} comments in {len(batches)} batches with {model}", file=sys.stderr)
 
         with ThreadPoolExecutor(workers) as pool:
             for batch, result in pool.map(run, batches):
@@ -115,7 +121,7 @@ def extract(
                         done[cm.comment_id] = [m.model_dump() for m in cm.mentions]
                 missing = wanted - done.keys()
                 if missing:
-                    print(f"  model skipped {len(missing)} comment ids; rerun to retry", file=sys.stderr)
+                    print(f"  model skipped {len(missing)} comment ids", file=sys.stderr)
                 cache_path.parent.mkdir(parents=True, exist_ok=True)
                 cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
 
