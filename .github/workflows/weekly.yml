@@ -4,6 +4,7 @@ on:
   schedule:
     # Thursdays 16:00 Europe/Zurich. GitHub cron is UTC, so fire at both possible UTC hours
     # (14:00 = CEST, 15:00 = CET); the guard step below drops the one that is too early.
+    # GitHub sometimes delays scheduled runs by hours; a trigger that lands after Thursday still runs.
     - cron: "0 14 * * 4"
     - cron: "0 15 * * 4"
   workflow_dispatch:
@@ -28,12 +29,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - name: Only run at 16:00 Zurich time
+      - name: Only run from Thursday 16:00 Zurich time
         id: guard
         run: |
+          dow=$(TZ=Europe/Zurich date +%u)  # 4 = Thursday
           hour=$(TZ=Europe/Zurich date +%H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hour" -lt 16 ]; then
-            echo "Zurich time is ${hour}:xx; skipping this trigger."
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$dow" -eq 4 ] && [ "$hour" -lt 16 ]; then
+            echo "Zurich time is Thursday ${hour}:xx; skipping this trigger."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
@@ -52,7 +54,7 @@ jobs:
       - name: Update library
         if: steps.guard.outputs.run == 'true'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
           BACKFILL: ${{ inputs.backfill_weeks || '0' }}

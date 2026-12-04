@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .extract import extract
 from .fetch import fetch_thread
+from .llm import DEFAULT_MODEL
 from .parse import parse_thread
 from .resolve import MentionRef, norm, resolve
 
@@ -22,7 +23,7 @@ PLAYED = {"playing", "finished", "dropped"}
 @dataclass
 class Options:
     data: Path = Path("data")
-    model: str = "claude-opus-5-5"
+    model: str = DEFAULT_MODEL
     effort: str = "low"
     batch_chars: int = 12000
     min_confidence: float = 0.5
@@ -83,6 +84,9 @@ def process_thread(url: str, opt: Options) -> WeekResult:
     print(f"thread {tid}: {len(comments)} comments", file=sys.stderr)
 
     mentions = extract(comments, out / "extractions.json", opt.model, opt.effort, opt.batch_chars)
+    if missing := len(comments) - len(mentions):
+        # Don't publish a partial (or empty) week; the cache keeps what worked, so a rerun is cheap.
+        raise RuntimeError(f"{missing} of {len(comments)} comments not extracted; rerun to retry")
     by_id = {c.id: c for c in comments}
 
     refs, rows = [], []

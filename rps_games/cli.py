@@ -16,6 +16,7 @@ from pathlib import Path
 from . import library
 from .discover import list_threads
 from .fetch import fetch_thread
+from .llm import DEFAULT_MODEL, EFFORTS
 from .parse import parse_thread
 from .pipeline import Options, process_thread
 
@@ -25,8 +26,8 @@ README = Path("README.md")
 
 def _add_pipeline_opts(p: argparse.ArgumentParser) -> None:
     p.add_argument("--data", type=Path, default=Path("data"), help="cache + CSV output dir (default: data/)")
-    p.add_argument("--model", default="claude-opus-5-5", help="Claude model for extraction/disambiguation")
-    p.add_argument("--effort", default="low", choices=["low", "medium", "high"], help="extraction effort")
+    p.add_argument("--model", default=DEFAULT_MODEL, help="DeepSeek model for extraction/disambiguation")
+    p.add_argument("--effort", default="low", choices=EFFORTS, help="extraction effort")
     p.add_argument("--batch-chars", type=int, default=12000, help="comment chars per LLM call")
     p.add_argument("--min-confidence", type=float, default=0.5)
 

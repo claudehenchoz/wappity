@@ -20,10 +20,11 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-import anthropic
 import httpx
 from pydantic import BaseModel
 from rapidfuzz import fuzz
+
+from . import llm
 
 ROMAN = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
 
@@ -110,23 +111,17 @@ same-name reboots apart (with no other signal, prefer the most recent / most pop
 if no candidate is that game, or if the title is not a video game."""
 
 
-def _llm_pick(client: anthropic.Anthropic, model: str, items: list[dict]) -> dict[str, int | None]:
+def _llm_pick(model: str, items: list[dict]) -> dict[str, int | None]:
     out: dict[str, int | None] = {}
     for i in range(0, len(items), 25):
         chunk = items[i : i + 25]
-        resp = client.messages.parse(
-            model=model,
-            max_tokens=16000,
-            system=PICK_SYSTEM,
-            messages=[{"role": "user", "content": json.dumps(chunk, ensure_ascii=False, indent=1)}],
-            output_config={"effort": "low"},
-            output_format=Picks,
-        )
-        if resp.stop_reason != "end_turn" or resp.parsed_output is None:
-            print(f"  disambiguation chunk failed: {resp.stop_reason}", file=sys.stderr)
+        try:
+            picks = llm.parse_json(model, "low", PICK_SYSTEM, json.dumps(chunk, ensure_ascii=False, indent=1), Picks)
+        except Exception as e:
+            print(f"  disambiguation chunk failed: {e}", file=sys.stderr)
             continue
         valid = {it["title"]: {c["id"] for c in it["candidates"]} for it in chunk}
-        for p in resp.parsed_output.picks:
+        for p in picks.picks:
             if p.title in valid:
                 out[p.title] = p.igdb_id if p.igdb_id in valid[p.title] else None
     return out
@@ -159,7 +154,7 @@ def _resolve_igdb(
 
     if ambiguous:
         print(f"  asking {model} to disambiguate {len(ambiguous)} titles", file=sys.stderr)
-        picks = _llm_pick(anthropic.Anthropic(), model, ambiguous)
+        picks = _llm_pick(model, ambiguous)
         for item in ambiguous:
             title = item["title"]
             pid = picks.get(title)

@@ -16,7 +16,7 @@ Extracts the games people mention in the comments of Rock Paper Shotgun's weekly
 and ranks them.
 
 ```
-RPS archive ─► newest thread ─► parse comments ─► Claude extracts mentions ─► IGDB normalizes ─► library/ + CSVs
+RPS archive ─► newest thread ─► parse comments ─► DeepSeek extracts mentions ─► IGDB normalizes ─► library/ + CSVs
 ```
 
 A GitHub Action runs this every Thursday at 16:00 Swiss time on the previous weekend's thread.
@@ -26,14 +26,14 @@ Each run adds a page to [`library/`](library/index.md), refreshes the
 ## Requirements
 
 - Python 3.13+ and [uv](https://docs.astral.sh/uv/)
-- An Anthropic API key
+- A [DeepSeek API](https://platform.deepseek.com/) key
 - Optional, recommended: IGDB access through a Twitch developer app, for canonical names and release years
 
 ## Setup
 
 ```sh
 uv sync
-export ANTHROPIC_API_KEY=sk-ant-...
+export DEEPSEEK_API_KEY=sk-...
 ```
 
 ### IGDB credentials (optional)
@@ -48,7 +48,7 @@ export ANTHROPIC_API_KEY=sk-ant-...
    export TWITCH_CLIENT_SECRET=...
    ```
 
-Without these, titles are normalized by merging near-identical spellings of Claude's titles
+Without these, titles are normalized by merging near-identical spellings of the model's titles
 instead of matching them against IGDB. No release years are available in that mode.
 
 ## Usage
@@ -89,11 +89,11 @@ The short form `uv run rps-games <URL>` still works.
 | Flag | Default | Description |
 |---|---|---|
 | `--data DIR` | `data` | Directory for caches and outputs |
-| `--model ID` | `claude-opus-5-5` | Claude model for extraction and IGDB disambiguation, e.g. `claude-haiku-5-5` for a cheaper run |
-| `--effort` | `low` | Extraction effort: `low`, `medium` or `high` |
-| `--batch-chars N` | `12000` | Characters of comment text per Claude call. Lower this if a batch fails with `max_tokens` |
-| `--min-confidence X` | `0.5` | Drop mentions Claude rated below this confidence (0–1) |
-| `--parse-only` | off | `thread` only: fetch and parse, write `comments.json`, skip Claude and IGDB |
+| `--model ID` | `deepseek-flash` | DeepSeek model for extraction and IGDB disambiguation (`deepseek-flash` is DeepSeek-V4.1-Flash; `deepseek-v4-pro` is the larger one) |
+| `--effort` | `low` | Extraction effort: `low`, `high` or `max` |
+| `--batch-chars N` | `12000` | Characters of comment text per model call. Lower this if a batch fails with `max_tokens` |
+| `--min-confidence X` | `0.5` | Drop mentions the model rated below this confidence (0–1) |
+| `--parse-only` | off | `thread` only: fetch and parse, write `comments.json`, skip the model and IGDB |
 
 ## Automation (GitHub Actions)
 
@@ -102,6 +102,7 @@ The workflow in [`.github/workflows/weekly.yml`](.github/workflows/weekly.yml):
 1. Runs every Thursday at 16:00 Europe/Zurich time, following summer time. GitHub's cron only
    understands UTC, so the workflow is triggered at both 14:00 and 15:00 UTC, and a guard step
    skips whichever one is too early. In summer the second trigger finds nothing new and does nothing.
+   GitHub sometimes delays scheduled runs by hours; a trigger that only lands on Friday still runs.
 2. Runs `rps-games weekly`.
 3. Commits any changes to `library/`, `data/aliases.json` and `README.md` as `github-actions[bot]`
    and pushes them to `main`.
@@ -115,7 +116,7 @@ secret** and add:
 
 | Secret | Required | Value |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | yes | Your Anthropic API key |
+| `DEEPSEEK_API_KEY` | yes | Your DeepSeek API key |
 | `TWITCH_CLIENT_ID` | recommended | Twitch app Client ID, for IGDB |
 | `TWITCH_CLIENT_SECRET` | recommended | Twitch app Client Secret, for IGDB |
 
@@ -154,8 +155,8 @@ Each processed thread also writes these files to `data/thread-<id>/`. They are n
 | File | Contents |
 |---|---|
 | `comments.json` | Every comment: `id`, `parent_id`, `depth`, `author`, `date` (Unix time), `likes`, `text` |
-| `extractions.json` | Raw Claude output per comment, cached per model |
-| `mentions.csv` | One row per game mention in a comment. Columns: the text as written, Claude's title, the resolved game and year, `relation`, `confidence`, and `method` (how the title was matched) |
+| `extractions.json` | Raw model output per comment, cached per model |
+| `mentions.csv` | One row per game mention in a comment. Columns: the text as written, the model's title, the resolved game and year, `relation`, `confidence`, and `method` (how the title was matched) |
 | `games.csv` | One row per game, ranked |
 
 ### How games are ranked
@@ -187,10 +188,12 @@ Reruns are cheap and safe:
 
 - **Downloaded pages:** `data/raw/` keeps the downloaded HTML, so RPS is fetched once per thread.
   Delete the thread's files there to fetch again, for example after more comments are posted.
-- **Claude results:** saved per model and comment, so a rerun only sends comments that are new
-  or failed last time. A failed batch is reported and retried on the next run.
+- **Model results:** saved per model and comment, so a rerun only sends comments that are new
+  or failed last time. A failed batch is reported, and the thread is not added to the library
+  until every comment has been extracted, so the next run retries it instead of publishing a
+  partial or empty week.
 - **Title matches:** `data/aliases.json` stores every resolved title and is shared across threads,
-  so games that come up every week skip IGDB and Claude.
+  so games that come up every week skip IGDB and the model.
 
 ### Fixing a wrong match
 
@@ -207,16 +210,16 @@ To check matches, filter `mentions.csv` on `method`:
 | `method` | How the title was matched |
 |---|---|
 | `exact` / `fuzzy` | Clear IGDB match |
-| `llm` | Claude picked among IGDB candidates |
-| `unresolved` | No IGDB match; Claude's title is kept |
+| `llm` | The model picked among IGDB candidates |
+| `unresolved` | No IGDB match; the model's title is kept |
 | `cluster` | Spellings merged; IGDB not configured |
 
 The `fuzzy` and `llm` rows are the ones most worth reviewing.
 
 A fix only affects threads processed afterwards. To apply it to weeks already in the library, run
 `uv run rps-games weekly --backfill-weeks N --force` locally and commit the result. This is cheap
-locally, because the Claude results are cached in `data/`. In GitHub Actions the cache isn't kept
-between runs, so the Claude calls would be paid for again.
+locally, because the model results are cached in `data/`. In GitHub Actions the cache isn't kept
+between runs, so the model calls would be paid for again.
 
 ## Project layout
 
@@ -225,8 +228,9 @@ rps_games/
   discover.py  lists weekend threads from RPS's monthly archive pages
   fetch.py     reads the publish date and thread id from the article, downloads /community/thread/<id>
   parse.py     turns the thread HTML into flat comments with reply parents
-  extract.py   batched Claude calls with a fixed response format, cached per model
-  resolve.py   IGDB search + fuzzy matching + Claude tie-breaking, or title merging without IGDB
+  extract.py   batched DeepSeek calls returning schema-checked JSON, cached per model
+  resolve.py   IGDB search + fuzzy matching + model tie-breaking, or title merging without IGDB
+  llm.py       the DeepSeek chat-completions client (JSON mode, validated with Pydantic, retries)
   pipeline.py  runs one thread end to end, writes the CSVs, returns the week's results
   library.py   saves week JSON and renders the week pages, the 3-month view, the index and the README block
   cli.py       the thread / weekly / render subcommands

@@ -6,11 +6,11 @@ import json
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from typing import Any, Literal
+from typing import Literal
 
-import anthropic
 from pydantic import BaseModel
 
+from . import llm
 from .parse import Comment
 
 Relation = Literal["playing", "finished", "dropped", "planning", "mentioned", "comparison"]
@@ -76,28 +76,8 @@ def _render(batch: list[Comment], by_id: dict[str, Comment]) -> str:
     return "<comments>\n" + json.dumps(items, ensure_ascii=False, indent=1) + "\n</comments>"
 
 
-def _call(client: anthropic.Anthropic, model: str, effort: str, batch_text: str) -> BatchResult:
-    kwargs: dict[str, Any] = dict(
-        model=model,
-        max_tokens=16000,
-        system=[{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
-        messages=[{"role": "user", "content": batch_text}],
-        output_config={"effort": effort},
-        output_format=BatchResult,
-    )
-    if model in {"claude-opus-5-5", "claude-sonnet-5-5"}:
-        # Server-side fallback if a safety classifier declines (unlikely here, but cheap insurance).
-        resp = client.beta.messages.parse(
-            betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs
-        )
-    else:
-        resp = client.messages.parse(**kwargs)
-
-    if resp.stop_reason == "refusal":
-        raise RuntimeError(f"refused: {resp.stop_details}")
-    if resp.stop_reason == "max_tokens":
-        raise RuntimeError("hit max_tokens; lower --batch-chars")
-    return resp.parsed_output
+def _call(model: str, effort: str, batch_text: str) -> BatchResult:
+    return llm.parse_json(model, effort, SYSTEM, batch_text, BatchResult)
 
 
 def extract(
@@ -115,13 +95,12 @@ def extract(
     by_id = {c.id: c for c in comments}
 
     if todo:
-        client = anthropic.Anthropic()
         batches = _batches(todo, batch_chars)
         print(f"extracting {len(todo)} comments in {len(batches)} batches with {model}", file=sys.stderr)
 
         def run(batch: list[Comment]) -> tuple[list[Comment], BatchResult | Exception]:
             try:
-                return batch, _call(client, model, effort, _render(batch, by_id))
+                return batch, _call(model, effort, _render(batch, by_id))
             except Exception as e:  # keep going; failed batches are retried on next run
                 return batch, e
 
