@@ -2,7 +2,7 @@
 
 [Last 3 months](last-3-months.md)
 
-- [#409 · 21 Nov 2026](weeks/2026-11-21-409.md) — 165 comments · 
+- [#409 · 21 Nov 2026](weeks/2026-11-21-409.md) — 183 comments · Grand Theft Auto VI, Grand Theft Auto V, Baldur's Gate III
 - [#408 · 14 Nov 2026](weeks/2026-11-14-408.md) — 241 comments · Queen's Domain, The Legend of Zelda: Ocarina of Time, Cyberpunk 2077
 - [#407 · 7 Nov 2026](weeks/2026-11-07-407.md) — 179 comments · Queen's Domain, World of Warcraft: Forever, The Witcher 3: Wild Hunt
 - [#406 · 31 Oct 2026](weeks/2026-10-31-406.md) — 193 comments · Cyberpunk 2077, Probably Stolen, Fire Emblem: Three Houses

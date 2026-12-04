@@ -1,7 +1,7 @@
 # rps-games
 
 <!-- library:start -->
-**Latest thread:** [#409 · 21 Nov 2026](library/weeks/2026-11-21-409.md) — 
+**Latest thread:** [#409 · 21 Nov 2026](library/weeks/2026-11-21-409.md) — Grand Theft Auto VI, Grand Theft Auto V, Baldur's Gate III, Dungeon Crawl Stone Soup, Grand Theft Auto III
 
 **Library:** [Last 3 months](library/last-3-months.md) · [All weeks](library/index.md)
 
