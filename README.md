@@ -1,7 +1,7 @@
 # rps-games
 
 <!-- library:start -->
-**Latest thread:** [#409 · 21 Nov 2026](library/weeks/2026-11-21-409.md) — Grand Theft Auto VI, Grand Theft Auto V, Baldur's Gate III, Dungeon Crawl Stone Soup, Grand Theft Auto III
+**Latest thread:** [#410 · 28 Nov 2026](library/weeks/2026-11-28-410.md) — Grand Theft Auto VI, Cyberpunk 2077, The Legend of Zelda: Ocarina of Time, 9 Kings, Death Stranding 2: On the Beach
 
 **Library:** [Last 3 months](library/last-3-months.md) · [All weeks](library/index.md)
 

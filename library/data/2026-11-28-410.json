@@ -1,0 +1,3798 @@
+{
+ "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
+ "number": 410,
+ "thread_id": "3elvo1",
+ "published": "2026-11-28T10:00:00+00:00",
+ "comment_count": 165,
+ "commenters": 59,
+ "games": [
+  {
+   "key": "igdb:52189",
+   "name": "Grand Theft Auto VI",
+   "year": 2026,
+   "players": 4,
+   "mentioners": 9,
+   "comments": 17,
+   "likes": 129
+  },
+  {
+   "key": "igdb:1877",
+   "name": "Cyberpunk 2077",
+   "year": 2020,
+   "players": 3,
+   "mentioners": 3,
+   "comments": 3,
+   "likes": 65
+  },
+  {
+   "key": "igdb:405460",
+   "name": "The Legend of Zelda: Ocarina of Time",
+   "year": 2026,
+   "players": 2,
+   "mentioners": 3,
+   "comments": 3,
+   "likes": 46
+  },
+  {
+   "key": "igdb:288741",
+   "name": "9 Kings",
+   "year": 2026,
+   "players": 2,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 36
+  },
+  {
+   "key": "igdb:228530",
+   "name": "Death Stranding 2: On the Beach",
+   "year": 2025,
+   "players": 2,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 28
+  },
+  {
+   "key": "igdb:51528",
+   "name": "Telling Lies",
+   "year": 2019,
+   "players": 2,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 16
+  },
+  {
+   "key": "title:roottrees are dead roottreemania",
+   "name": "The Roottrees are Dead: Roottreemania",
+   "year": null,
+   "players": 2,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 14
+  },
+  {
+   "key": "igdb:1020",
+   "name": "Grand Theft Auto V",
+   "year": 2013,
+   "players": 1,
+   "mentioners": 4,
+   "comments": 5,
+   "likes": 60
+  },
+  {
+   "key": "igdb:406341",
+   "name": "The Message From Deep Space",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 3,
+   "comments": 3,
+   "likes": 35
+  },
+  {
+   "key": "igdb:12",
+   "name": "Vampire: The Masquerade - Redemption",
+   "year": 2000,
+   "players": 1,
+   "mentioners": 3,
+   "comments": 3,
+   "likes": 26
+  },
+  {
+   "key": "igdb:3070",
+   "name": "Euro Truck Simulator 2",
+   "year": 2012,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 51
+  },
+  {
+   "key": "igdb:215769",
+   "name": "Cyberpunk 2077: Phantom Liberty",
+   "year": 2023,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 50
+  },
+  {
+   "key": "igdb:331215",
+   "name": "Saros",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 42
+  },
+  {
+   "key": "igdb:252827",
+   "name": "Star Wars Outlaws",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 40
+  },
+  {
+   "key": "igdb:171215",
+   "name": "Outcast: A New Beginning",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 27
+  },
+  {
+   "key": "igdb:123",
+   "name": "World of Warcraft",
+   "year": 2004,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 26
+  },
+  {
+   "key": "igdb:264412",
+   "name": "EA Sports WRC",
+   "year": 2023,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 4,
+   "likes": 25
+  },
+  {
+   "key": "igdb:110411",
+   "name": "Dirt Rally 2.0",
+   "year": 2019,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 23
+  },
+  {
+   "key": "igdb:296831",
+   "name": "Slay the Spire II",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 4,
+   "likes": 23
+  },
+  {
+   "key": "igdb:27553",
+   "name": "LA Street Racing",
+   "year": 2006,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 22
+  },
+  {
+   "key": "igdb:133301",
+   "name": "Dirt 5",
+   "year": 2020,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 21
+  },
+  {
+   "key": "igdb:250616",
+   "name": "Helldivers 2",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 21
+  },
+  {
+   "key": "igdb:258775",
+   "name": "Queen's Domain",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 21
+  },
+  {
+   "key": "igdb:863",
+   "name": "Sid Meier's Alpha Centauri",
+   "year": 1999,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 21
+  },
+  {
+   "key": "igdb:9789",
+   "name": "RimWorld",
+   "year": 2018,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 20
+  },
+  {
+   "key": "igdb:143610",
+   "name": "Triangle Strategy",
+   "year": 2022,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 17
+  },
+  {
+   "key": "igdb:290107",
+   "name": "Echo Weaver",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 14
+  },
+  {
+   "key": "igdb:328946",
+   "name": "Ginger",
+   "year": 2025,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 10
+  },
+  {
+   "key": "igdb:27509",
+   "name": "Heaven's Vault",
+   "year": 2019,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 7
+  },
+  {
+   "key": "igdb:16",
+   "name": "Fallout: New Vegas",
+   "year": 2010,
+   "players": 1,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 1
+  },
+  {
+   "key": "igdb:316987",
+   "name": "No, I'm Not A Human",
+   "year": 2025,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 33
+  },
+  {
+   "key": "igdb:122134",
+   "name": "Simulacra 2",
+   "year": 2019,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 33
+  },
+  {
+   "key": "igdb:9630",
+   "name": "Fallout 4",
+   "year": 2015,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 30
+  },
+  {
+   "key": "igdb:2263",
+   "name": "Gothic 3",
+   "year": 2006,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 30
+  },
+  {
+   "key": "igdb:214492",
+   "name": "Rift of the NecroDancer",
+   "year": 2025,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:146762",
+   "name": "Game Builder Garage",
+   "year": 2021,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 25
+  },
+  {
+   "key": "igdb:411566",
+   "name": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 25
+  },
+  {
+   "key": "igdb:1907",
+   "name": "Grim Dawn",
+   "year": 2016,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 24
+  },
+  {
+   "key": "igdb:352",
+   "name": "Battlefield: Bad Company 2",
+   "year": 2010,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:356552",
+   "name": "Clive Barker's Hellraiser: Revival",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:6801",
+   "name": "Far Cry 4",
+   "year": 2014,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:376483",
+   "name": "Horses of Hoofprint Bay",
+   "year": null,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:389458",
+   "name": "Underkeep",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:358537",
+   "name": "Village in the Shade",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:119171",
+   "name": "Baldur's Gate III",
+   "year": 2023,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:347633",
+   "name": "Mortal Shell II",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:145828",
+   "name": "Selaco",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:282831",
+   "name": "The Blood of Dawnwalker",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:194744",
+   "name": "The Cub",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:143114",
+   "name": "Total War: Warhammer III",
+   "year": 2022,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:203268",
+   "name": "Total War: Warhammer III - Immortal Empires",
+   "year": null,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:32283",
+   "name": "UBoat",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:360260",
+   "name": "Monomoon",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "igdb:3041",
+   "name": "Shining Force",
+   "year": 1992,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "igdb:185258",
+   "name": "ARC Raiders",
+   "year": 2025,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:133004",
+   "name": "Assassin's Creed Valhalla",
+   "year": 2020,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:494",
+   "name": "Bulletstorm",
+   "year": 2011,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:129596",
+   "name": "Cyber Knights: Flashpoint",
+   "year": 2025,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:366896",
+   "name": "Fire Emblem: Fortune's Weave",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:730",
+   "name": "Grand Theft Auto III",
+   "year": 2001,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:11061",
+   "name": "Hexcells Infinite",
+   "year": 2014,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:229067",
+   "name": "Roman Sands RE:Build",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:216692",
+   "name": "Tenebris Somnia",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:23323",
+   "name": "The Legend of Heroes: Trails to Azure",
+   "year": 2020,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:1039",
+   "name": "The Legend of Zelda: Ocarina of Time 3D",
+   "year": 2011,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:1942",
+   "name": "The Witcher 3: Wild Hunt",
+   "year": 2015,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:236547",
+   "name": "Thronefall",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:417650",
+   "name": "World of Warcraft: Forever",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:215060",
+   "name": "Assassin's Creed Mirage",
+   "year": 2023,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:300976",
+   "name": "Assassin's Creed Shadows",
+   "year": 2025,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:152202",
+   "name": "Avatar: Frontiers of Pandora",
+   "year": 2023,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:294041",
+   "name": "Marvel Rivals",
+   "year": 2024,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:134584",
+   "name": "Returnal",
+   "year": 2021,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:4786",
+   "name": "The Evil Within",
+   "year": 2014,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:430363",
+   "name": "The Last Gas Station: Winter Resort",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:2903",
+   "name": "Warframe",
+   "year": 2013,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:153743",
+   "name": "Enderal: Forgotten Stories - Special Edition",
+   "year": 2021,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 12
+  },
+  {
+   "key": "igdb:50199",
+   "name": "Metro: Last Light Redux",
+   "year": 2014,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 12
+  },
+  {
+   "key": "igdb:119332",
+   "name": "The Curious Tale of the Stolen Pets",
+   "year": 2019,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 12
+  },
+  {
+   "key": "igdb:138244",
+   "name": "Midnight Fight Express",
+   "year": 2022,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "title:null carrier",
+   "name": "Null Carrier",
+   "year": null,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:328614",
+   "name": "Zhen: Shattered Legacy",
+   "year": null,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:381247",
+   "name": "Ace Combat 8: Wings of Theve",
+   "year": 2026,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 9
+  },
+  {
+   "key": "igdb:7334",
+   "name": "Bloodborne",
+   "year": 2015,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 9
+  },
+  {
+   "key": "igdb:15863",
+   "name": "Crimson Skies",
+   "year": 2000,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 9
+  },
+  {
+   "key": "igdb:530",
+   "name": "Hitman: Absolution",
+   "year": 2012,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 7
+  },
+  {
+   "key": "igdb:25623",
+   "name": "Monster Hunter Generations Ultimate",
+   "year": 2017,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 6
+  },
+  {
+   "key": "igdb:172425",
+   "name": "Monster Hunter Rise: Sunbreak",
+   "year": 2022,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 6
+  },
+  {
+   "key": "title:folded tables",
+   "name": "Folded Tables",
+   "year": null,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 5
+  },
+  {
+   "key": "igdb:219574",
+   "name": "Supreme Ruler 2030",
+   "year": 2023,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 5
+  },
+  {
+   "key": "igdb:26192",
+   "name": "The Last of Us Part II",
+   "year": 2020,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 3
+  },
+  {
+   "key": "igdb:24",
+   "name": "X-COM: UFO Defense",
+   "year": 1994,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 3
+  },
+  {
+   "key": "igdb:13",
+   "name": "Fallout: A Post Nuclear Role Playing Game",
+   "year": 1997,
+   "players": 1,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:78",
+   "name": "Dragon Age II",
+   "year": 2011,
+   "players": 0,
+   "mentioners": 3,
+   "comments": 3,
+   "likes": 30
+  },
+  {
+   "key": "igdb:1887",
+   "name": "Dragon Age: Inquisition",
+   "year": 2014,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 28
+  },
+  {
+   "key": "igdb:30208",
+   "name": "Dragon Age: The Veilguard",
+   "year": 2024,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 28
+  },
+  {
+   "key": "igdb:50212",
+   "name": "Cross Racing Championship Extreme 2005",
+   "year": 2005,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 22
+  },
+  {
+   "key": "igdb:76",
+   "name": "Dragon Age: Origins",
+   "year": 2009,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 22
+  },
+  {
+   "key": "igdb:25076",
+   "name": "Red Dead Redemption 2",
+   "year": 2018,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 22
+  },
+  {
+   "key": "igdb:213153",
+   "name": "Roberta Williams' King's Quest I: Quest for the Crown",
+   "year": 1990,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 22
+  },
+  {
+   "key": "igdb:73",
+   "name": "Mass Effect",
+   "year": 2007,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 21
+  },
+  {
+   "key": "igdb:14",
+   "name": "Fallout 2",
+   "year": 1998,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 19
+  },
+  {
+   "key": "igdb:980",
+   "name": "Grand Theft Auto",
+   "year": 1997,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 17
+  },
+  {
+   "key": "igdb:11346",
+   "name": "Her Story",
+   "year": 2015,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 15
+  },
+  {
+   "key": "igdb:731",
+   "name": "Grand Theft Auto IV",
+   "year": 2008,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 14
+  },
+  {
+   "key": "igdb:236694",
+   "name": "Paranormasight: The Seven Mysteries of Honjo",
+   "year": 2023,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 13
+  },
+  {
+   "key": "igdb:732",
+   "name": "Grand Theft Auto: San Andreas",
+   "year": 2004,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 11
+  },
+  {
+   "key": "igdb:733",
+   "name": "Grand Theft Auto: Vice City",
+   "year": 2002,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 4
+  },
+  {
+   "key": "igdb:1924",
+   "name": "Police Quest: In Pursuit of the Death Angel",
+   "year": 1987,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 4
+  },
+  {
+   "key": "igdb:17807",
+   "name": "Aquadelic GT",
+   "year": 2007,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 3
+  },
+  {
+   "key": "igdb:385063",
+   "name": "Funeral for the Sun",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 3,
+   "likes": 3
+  },
+  {
+   "key": "igdb:385",
+   "name": "Final Fantasy",
+   "year": 1987,
+   "players": 0,
+   "mentioners": 2,
+   "comments": 2,
+   "likes": 2
+  },
+  {
+   "key": "igdb:251833",
+   "name": "Balatro",
+   "year": 2024,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 2,
+   "likes": 33
+  },
+  {
+   "key": "igdb:218282",
+   "name": "1000xResist",
+   "year": 2024,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:279624",
+   "name": "Big Walk",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:152271",
+   "name": "Citizen Sleeper",
+   "year": 2022,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:252853",
+   "name": "Citizen Sleeper 2: Starward Vector",
+   "year": 2025,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:9730",
+   "name": "Firewatch",
+   "year": 2016,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:113112",
+   "name": "Hades",
+   "year": 2020,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:228525",
+   "name": "Hades II",
+   "year": 2025,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:252836",
+   "name": "Jusant",
+   "year": 2023,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:115282",
+   "name": "Tetris 99",
+   "year": 2019,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "igdb:103221",
+   "name": "Tetris Effect",
+   "year": 2018,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 27
+  },
+  {
+   "key": "title:shelves and sorcery tidy up the enchanted shop potion dlc",
+   "name": "Shelves and Sorcery: Tidy Up the Enchanted Shop - Potion DLC",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 25
+  },
+  {
+   "key": "title:shelves and sorcery tidy up the enchanted shop weapons dlc",
+   "name": "Shelves and Sorcery: Tidy Up the Enchanted Shop - Weapons DLC",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 25
+  },
+  {
+   "key": "igdb:3212",
+   "name": "The Sims 4",
+   "year": 2014,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 24
+  },
+  {
+   "key": "igdb:136604",
+   "name": "Control: Ultimate Edition",
+   "year": 2020,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 23
+  },
+  {
+   "key": "igdb:387535",
+   "name": "NYT Crossplay: Play and Spell",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 23
+  },
+  {
+   "key": "igdb:2003",
+   "name": "Batman: Arkham Origins",
+   "year": 2013,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 22
+  },
+  {
+   "key": "igdb:18219",
+   "name": "Die Hard: Nakatomi Plaza",
+   "year": 2002,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 22
+  },
+  {
+   "key": "igdb:28552",
+   "name": "Far Cry 5",
+   "year": 2018,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:126290",
+   "name": "Far Cry 6",
+   "year": 2021,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:74",
+   "name": "Mass Effect 2",
+   "year": 2010,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:424",
+   "name": "Resident Evil",
+   "year": 1996,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:866",
+   "name": "Sid Meier's Civilization V",
+   "year": 2010,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 21
+  },
+  {
+   "key": "igdb:9894",
+   "name": "1nsane",
+   "year": 2000,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:305152",
+   "name": "Clair Obscur: Expedition 33",
+   "year": 2025,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:43",
+   "name": "Deus Ex: Human Revolution",
+   "year": 2011,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:14593",
+   "name": "Hollow Knight",
+   "year": 2017,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:7423",
+   "name": "King's Field",
+   "year": 1995,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:96",
+   "name": "Need for Speed: Underground",
+   "year": 2003,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:77346",
+   "name": "Street Legal Racing: Redline",
+   "year": 2003,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:19229",
+   "name": "Street Rod",
+   "year": 1989,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:3022",
+   "name": "Transistor",
+   "year": 2014,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:11",
+   "name": "Vampire: The Masquerade - Bloodlines",
+   "year": 2004,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:1121",
+   "name": "Watch Dogs",
+   "year": 2014,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 20
+  },
+  {
+   "key": "igdb:335232",
+   "name": "Appulse",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:399433",
+   "name": "Dice Have No Eyes",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:279374",
+   "name": "Duck Detective: The Secret Salami",
+   "year": 2024,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:299368",
+   "name": "Feline Forensics and the Meowseum Mystery",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:399307",
+   "name": "Furyball: Rogue Revenge",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:403291",
+   "name": "InCowMental",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:405595",
+   "name": "Last Bullet",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:341134",
+   "name": "Scale the Depths",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 19
+  },
+  {
+   "key": "igdb:5574",
+   "name": "7 Days to Die",
+   "year": 2024,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:472",
+   "name": "The Elder Scrolls V: Skyrim",
+   "year": 2011,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:9898",
+   "name": "Total War: Warhammer",
+   "year": 2016,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 18
+  },
+  {
+   "key": "igdb:191435",
+   "name": "Animal Well",
+   "year": 2024,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "igdb:82373",
+   "name": "Disgaea 1 Complete",
+   "year": 2018,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "igdb:426713",
+   "name": "Fate of the Galaxy",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "title:fell seal arbiter s mask",
+   "name": "Fell Seal: Arbiter's Mask",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "igdb:192840",
+   "name": "Symphony of War: The Nephilim Saga",
+   "year": 2022,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "igdb:23733",
+   "name": "Tunic",
+   "year": 2022,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 16
+  },
+  {
+   "key": "igdb:957",
+   "name": "Duke Nukem",
+   "year": 1991,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:7046",
+   "name": "Factorio",
+   "year": 2020,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:7346",
+   "name": "The Legend of Zelda: Breath of the Wild",
+   "year": 2017,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:342158",
+   "name": "Trails",
+   "year": 2025,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:344655",
+   "name": "Warhammer 40,000: Dark Heresy",
+   "year": 2027,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:203259",
+   "name": "Warhammer 40,000: Rogue Trader",
+   "year": 2023,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:75379",
+   "name": "World of Warcraft Classic",
+   "year": 2019,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 15
+  },
+  {
+   "key": "igdb:398398",
+   "name": "Banneret",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:346229",
+   "name": "Cardburners",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:135002",
+   "name": "Emuurom",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:279120",
+   "name": "Map Map: A Game About Maps",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:139252",
+   "name": "Potato Flowers in Full Bloom",
+   "year": 2022,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:176099",
+   "name": "Slice & Dice",
+   "year": 2021,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:347776",
+   "name": "Thalassic Dice",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:402643",
+   "name": "The Incentive Program",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:399018",
+   "name": "The Silver Crow",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:412896",
+   "name": "Thousands of Chroma",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 14
+  },
+  {
+   "key": "igdb:109259",
+   "name": "Nighthawks",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:350434",
+   "name": "The Incident at Galley House",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:354933",
+   "name": "The Last Gas Station",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "igdb:432185",
+   "name": "Warframe: Tau",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 13
+  },
+  {
+   "key": "title:ball fall dungeon crawl",
+   "name": "Ball, Fall, Dungeon Crawl",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "title:conjoined",
+   "name": "Conjoined",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:8965",
+   "name": "Darkest Dungeon",
+   "year": 2016,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:145099",
+   "name": "Death's Door",
+   "year": 2021,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "title:hold the gates",
+   "name": "Hold The Gates",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "title:mortar and malady",
+   "name": "Mortar and Malady",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:391920",
+   "name": "Skills & Raids",
+   "year": 2026,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:196230",
+   "name": "Stacklands",
+   "year": 2022,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:221740",
+   "name": "Suika Game",
+   "year": 2021,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "igdb:406744",
+   "name": "The Planetary Archive",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 11
+  },
+  {
+   "key": "title:pokemon go",
+   "name": "Pokémon Go",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 10
+  },
+  {
+   "key": "igdb:345597",
+   "name": "Fireside Feelings",
+   "year": 2025,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 7
+  },
+  {
+   "key": "igdb:233571",
+   "name": "Hitman World of Assassination",
+   "year": 2023,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 7
+  },
+  {
+   "key": "igdb:880",
+   "name": "Resident Evil 2",
+   "year": 1998,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 5
+  },
+  {
+   "key": "igdb:198499",
+   "name": "Chants of Sennaar",
+   "year": 2023,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 3
+  },
+  {
+   "key": "igdb:142803",
+   "name": "Diablo II: Resurrected",
+   "year": 2021,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 3
+  },
+  {
+   "key": "title:dragon age",
+   "name": "Dragon Age",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 2,
+   "likes": 3
+  },
+  {
+   "key": "title:xcom",
+   "name": "XCOM",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 3
+  },
+  {
+   "key": "igdb:1250",
+   "name": "Gabriel Knight: Sins of the Fathers",
+   "year": 1993,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 2
+  },
+  {
+   "key": "igdb:152288",
+   "name": "Immortality",
+   "year": 2022,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 2
+  },
+  {
+   "key": "title:out run",
+   "name": "Out Run",
+   "year": null,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 2
+  },
+  {
+   "key": "igdb:313",
+   "name": "SWAT 3: Close Quarters Battle",
+   "year": 1999,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 2
+  },
+  {
+   "key": "igdb:316",
+   "name": "SWAT 4",
+   "year": 2005,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 2
+  },
+  {
+   "key": "igdb:943",
+   "name": "Colin McRae: Dirt",
+   "year": 2007,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:428",
+   "name": "Final Fantasy Tactics",
+   "year": 1997,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:1252",
+   "name": "Gabriel Knight 3: Blood of the Sacred, Blood of the Damned",
+   "year": 1999,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:7501",
+   "name": "King's Quest VI: Heir Today, Gone Tomorrow",
+   "year": 1992,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:19531",
+   "name": "Prey",
+   "year": 2017,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:333",
+   "name": "Quake",
+   "year": 1996,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:32009",
+   "name": "Quest for Glory Collection",
+   "year": 2016,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:28",
+   "name": "Space Quest: The Sarien Encounter",
+   "year": 1986,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:5550",
+   "name": "Tactics Ogre: Let Us Cling Together",
+   "year": 1995,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:288983",
+   "name": "The Roottrees Are Dead",
+   "year": 2025,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 1
+  },
+  {
+   "key": "igdb:15",
+   "name": "Fallout 3",
+   "year": 2008,
+   "players": 0,
+   "mentioners": 1,
+   "comments": 1,
+   "likes": 0
+  }
+ ],
+ "mentions": [
+  {
+   "comment_id": "09roz9j",
+   "author": "Ole Nic",
+   "game_key": "igdb:27553",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "09rozr9",
+   "author": "cpt_freakout",
+   "game_key": "igdb:109259",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "09rozr9",
+   "author": "cpt_freakout",
+   "game_key": "igdb:350434",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "09rozr9",
+   "author": "cpt_freakout",
+   "game_key": "title:roottrees are dead roottreemania",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "1yklo2q",
+   "author": "Bacchanalious Lovejoy",
+   "game_key": "igdb:1907",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "1yklo2q",
+   "author": "Bacchanalious Lovejoy",
+   "game_key": "igdb:3070",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "1yklo3q",
+   "author": "juan_h",
+   "game_key": "igdb:863",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "1yklov7",
+   "author": "jaffa, kree",
+   "game_key": "igdb:1877",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "1yklov7",
+   "author": "jaffa, kree",
+   "game_key": "igdb:215769",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "1yklov7",
+   "author": "jaffa, kree",
+   "game_key": "igdb:2263",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "1yklov7",
+   "author": "jaffa, kree",
+   "game_key": "igdb:9630",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "1yklowq",
+   "author": "grouchface",
+   "game_key": "igdb:4786",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "1yklp6e",
+   "author": "jssebastian",
+   "game_key": "igdb:51528",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "202l34p",
+   "author": "Mr_B",
+   "game_key": "igdb:385063",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "202l34p",
+   "author": "Mr_B",
+   "game_key": "title:roottrees are dead roottreemania",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "202l372",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:26192",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "202l372",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "202l3xx",
+   "author": "Chase3303",
+   "game_key": "igdb:138244",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "202l3xx",
+   "author": "Chase3303",
+   "game_key": "igdb:52189",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "202lo4p",
+   "author": "Spacemonkeys",
+   "game_key": "igdb:376483",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "202lo4p",
+   "author": "Spacemonkeys",
+   "game_key": "igdb:389458",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "202logk",
+   "author": "Simes",
+   "game_key": "igdb:228530",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "202logk",
+   "author": "Simes",
+   "game_key": "igdb:2903",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "202logk",
+   "author": "Simes",
+   "game_key": "igdb:354933",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "202logk",
+   "author": "Simes",
+   "game_key": "igdb:430363",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "202logk",
+   "author": "Simes",
+   "game_key": "igdb:432185",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "33ylo5v",
+   "author": "Spacewalk",
+   "game_key": "igdb:25076",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "33ylo5v",
+   "author": "Spacewalk",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "33ylo5v",
+   "author": "Spacewalk",
+   "game_key": "igdb:730",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "33ylp3q",
+   "author": "Hellos",
+   "game_key": "igdb:52189",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "33ylp3q",
+   "author": "Hellos",
+   "game_key": "title:pokemon go",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "33ylp6v",
+   "author": "particlese",
+   "game_key": "igdb:290107",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "33ylpkv",
+   "author": "cpt_freakout",
+   "game_key": "igdb:288983",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "33ylpkv",
+   "author": "cpt_freakout",
+   "game_key": "igdb:385063",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "33ylpr7",
+   "author": "cpt_freakout",
+   "game_key": "igdb:385",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "33ylpr7",
+   "author": "cpt_freakout",
+   "game_key": "title:dragon age",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "33ylpyx",
+   "author": "jssebastian",
+   "game_key": "igdb:11346",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "33ylpyx",
+   "author": "jssebastian",
+   "game_key": "igdb:290107",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "33ylpyx",
+   "author": "jssebastian",
+   "game_key": "igdb:51528",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "40g1k7y",
+   "author": "Saliken",
+   "game_key": "igdb:27509",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "40g1k7y",
+   "author": "Saliken",
+   "game_key": "igdb:328946",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "40g1kzp",
+   "author": "Eulrich",
+   "game_key": "igdb:385",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "40g1o3o",
+   "author": "Shacklestein",
+   "game_key": "igdb:7046",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "40g1o3o",
+   "author": "Shacklestein",
+   "game_key": "igdb:980",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "40g1olv",
+   "author": "zinzan",
+   "game_key": "igdb:32283",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "40g1oqv",
+   "author": "kalirion",
+   "game_key": "igdb:119332",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "40g1oqv",
+   "author": "kalirion",
+   "game_key": "igdb:50199",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:11",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:12",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:133301",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:19229",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:213153",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:27553",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:50212",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:77346",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:96",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "56kx1pm",
+   "author": "EgoMaster",
+   "game_key": "igdb:9894",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "56kx1qr",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "56kx1qr",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:732",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "56kx971",
+   "author": "EgoMaster",
+   "game_key": "igdb:1250",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "56kx971",
+   "author": "EgoMaster",
+   "game_key": "igdb:1924",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "56kx971",
+   "author": "EgoMaster",
+   "game_key": "igdb:313",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "56kx971",
+   "author": "EgoMaster",
+   "game_key": "igdb:316",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1ej45",
+   "author": "Saliken",
+   "game_key": "igdb:328946",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "6x1ej45",
+   "author": "Saliken",
+   "game_key": "igdb:406341",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "6x1ejkq",
+   "author": "Det. Bullock",
+   "game_key": "igdb:15863",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "6x1ejkq",
+   "author": "Det. Bullock",
+   "game_key": "igdb:381247",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "6x1ejkq",
+   "author": "Det. Bullock",
+   "game_key": "igdb:7334",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "6x1em73",
+   "author": "lglethal",
+   "game_key": "igdb:11061",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "6x1em73",
+   "author": "lglethal",
+   "game_key": "igdb:129596",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "6x1em73",
+   "author": "lglethal",
+   "game_key": "igdb:133004",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "6x1em73",
+   "author": "lglethal",
+   "game_key": "igdb:1877",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:135002",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:139252",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:176099",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:251833",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:279120",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:346229",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:347776",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:398398",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:399018",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:402643",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "6x1emo3",
+   "author": "Mr_B",
+   "game_key": "igdb:412896",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "70k6o50",
+   "author": "RickyParaphernalia",
+   "game_key": "igdb:406341",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "70k6om1",
+   "author": "DEspresso",
+   "game_key": "igdb:863",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "70k6ow1",
+   "author": "Creeping Death",
+   "game_key": "igdb:152202",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "70k6ow1",
+   "author": "Creeping Death",
+   "game_key": "igdb:215060",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "70k6ow1",
+   "author": "Creeping Death",
+   "game_key": "igdb:294041",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "70k6ow1",
+   "author": "Creeping Death",
+   "game_key": "igdb:300976",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "70k6plj",
+   "author": "Cornelis",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "96m4ljg",
+   "author": "particlese",
+   "game_key": "igdb:731",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "96m4lmr",
+   "author": "jssebastian",
+   "game_key": "igdb:12",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "96m4lmr",
+   "author": "jssebastian",
+   "game_key": "igdb:1252",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "96m4lv6",
+   "author": "greenman",
+   "game_key": "igdb:14",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "96m4lv6",
+   "author": "greenman",
+   "game_key": "igdb:194744",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "96m4lv6",
+   "author": "greenman",
+   "game_key": "igdb:288741",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "96m4lv6",
+   "author": "greenman",
+   "game_key": "igdb:5574",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "96m4o5y",
+   "author": "Cornelis",
+   "game_key": "igdb:1020",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "96m4o5y",
+   "author": "Cornelis",
+   "game_key": "igdb:143114",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "96m4o5y",
+   "author": "Cornelis",
+   "game_key": "igdb:203268",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "96m4o5y",
+   "author": "Cornelis",
+   "game_key": "igdb:472",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "96m4o5y",
+   "author": "Cornelis",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "96m4o5y",
+   "author": "Cornelis",
+   "game_key": "igdb:9898",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jr064",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:110411",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "e6jr064",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:133301",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "e6jr064",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:264412",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "e6jr064",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:50212",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "e6jr064",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:943",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jr0g4",
+   "author": "HyperTextHero",
+   "game_key": "igdb:185258",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "e6jr0g4",
+   "author": "HyperTextHero",
+   "game_key": "igdb:228530",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "e6jr0g4",
+   "author": "HyperTextHero",
+   "game_key": "igdb:252827",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "e6jr0g4",
+   "author": "HyperTextHero",
+   "game_key": "igdb:7346",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "e6jr0jx",
+   "author": "Eulrich",
+   "game_key": "igdb:203259",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "e6jr0jx",
+   "author": "Eulrich",
+   "game_key": "igdb:344655",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jr0jx",
+   "author": "Eulrich",
+   "game_key": "igdb:366896",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "e6jr0jx",
+   "author": "Eulrich",
+   "game_key": "igdb:417650",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "e6jr0jx",
+   "author": "Eulrich",
+   "game_key": "igdb:75379",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "e6jr0l6",
+   "author": "Eulrich",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jr0yx",
+   "author": "cpt_freakout",
+   "game_key": "igdb:236694",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:251833",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:279374",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:299368",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:335232",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:341134",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:399307",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:399433",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:403291",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "e6jrom0",
+   "author": "Mr_B",
+   "game_key": "igdb:405595",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "gkjro6k",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:12",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "gkjro6k",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:880",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "gkjrp9l",
+   "author": "RentalBeef",
+   "game_key": "igdb:1942",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "gkjrp9l",
+   "author": "RentalBeef",
+   "game_key": "igdb:216692",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "gkjrp9l",
+   "author": "RentalBeef",
+   "game_key": "igdb:229067",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "jygr6pw",
+   "author": "Cornelis",
+   "game_key": "igdb:1020",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "jygr6pw",
+   "author": "Cornelis",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "jygr6pw",
+   "author": "Cornelis",
+   "game_key": "igdb:731",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "jygr6pw",
+   "author": "Cornelis",
+   "game_key": "igdb:732",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "jygrj3q",
+   "author": "cpt_freakout",
+   "game_key": "igdb:250616",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "jygrj3q",
+   "author": "cpt_freakout",
+   "game_key": "igdb:296831",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "jygrj66",
+   "author": "Scarbir",
+   "game_key": "igdb:25076",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "jygrj66",
+   "author": "Scarbir",
+   "game_key": "igdb:345597",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "jygrj66",
+   "author": "Scarbir",
+   "game_key": "igdb:52189",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "jygroqq",
+   "author": "kipue",
+   "game_key": "igdb:78",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "jygrozv",
+   "author": "pertusaria",
+   "game_key": "igdb:406341",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "k1kr2gw",
+   "author": "silent.mo",
+   "game_key": "igdb:136604",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "k1kr2gw",
+   "author": "silent.mo",
+   "game_key": "igdb:387535",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "k1kr2yy",
+   "author": "RickyParaphernalia",
+   "game_key": "igdb:198499",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "k1kr2yy",
+   "author": "RickyParaphernalia",
+   "game_key": "igdb:27509",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "k1kr2yy",
+   "author": "RickyParaphernalia",
+   "game_key": "igdb:328946",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "k1kroj7",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:1020",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "k1kroj7",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:3212",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "k1kroj7",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:52189",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "k1kroz9",
+   "author": "aoanla",
+   "game_key": "igdb:3022",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "k1kroz9",
+   "author": "aoanla",
+   "game_key": "igdb:305152",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yx46x",
+   "author": "grouchface",
+   "game_key": "igdb:11346",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yx46x",
+   "author": "grouchface",
+   "game_key": "igdb:152288",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yx46x",
+   "author": "grouchface",
+   "game_key": "igdb:51528",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:103221",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:113112",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:115282",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:152271",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:1887",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:214492",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:218282",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:228525",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:252836",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:252853",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:279624",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:30208",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:3070",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:78",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "l5yxm29",
+   "author": "Zaz[nayka]",
+   "game_key": "igdb:9730",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxr1y",
+   "author": "Chase3303",
+   "game_key": "igdb:13",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "l5yxr1y",
+   "author": "Chase3303",
+   "game_key": "igdb:14",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "l5yxr1y",
+   "author": "Chase3303",
+   "game_key": "igdb:16",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "l5yxrqy",
+   "author": "Tomato Can",
+   "game_key": "igdb:134584",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "l5yxrqy",
+   "author": "Tomato Can",
+   "game_key": "igdb:236694",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "l5yxrv3",
+   "author": "Eulrich",
+   "game_key": "igdb:123",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "l5yxrv3",
+   "author": "Eulrich",
+   "game_key": "igdb:1887",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxrv3",
+   "author": "Eulrich",
+   "game_key": "igdb:30208",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxrv3",
+   "author": "Eulrich",
+   "game_key": "igdb:76",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "l5yxrv3",
+   "author": "Eulrich",
+   "game_key": "igdb:78",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "m1we0q5",
+   "author": "SeekerX",
+   "game_key": "igdb:296831",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "m1wegkv",
+   "author": "pertusaria",
+   "game_key": "igdb:146762",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wegkv",
+   "author": "pertusaria",
+   "game_key": "igdb:405460",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wex15",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:110411",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wex15",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:264412",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wex15",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:352",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wex15",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:73",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "m1wex15",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:74",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "m1wex15",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:76",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "m1wex15",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:866",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "m1wex47",
+   "author": "greenman",
+   "game_key": "igdb:15",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "m1wex47",
+   "author": "greenman",
+   "game_key": "igdb:16",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "m1wexq5",
+   "author": "Calmputer",
+   "game_key": "igdb:123",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wexq5",
+   "author": "Calmputer",
+   "game_key": "igdb:252827",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wexq5",
+   "author": "Calmputer",
+   "game_key": "igdb:411566",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "m1wexq5",
+   "author": "Calmputer",
+   "game_key": "title:shelves and sorcery tidy up the enchanted shop potion dlc",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "m1wexq5",
+   "author": "Calmputer",
+   "game_key": "title:shelves and sorcery tidy up the enchanted shop weapons dlc",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "oo1v5kr",
+   "author": "rustic",
+   "game_key": "igdb:9789",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "oo1v66g",
+   "author": "Coupon Bread",
+   "game_key": "igdb:233571",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "oo1v66g",
+   "author": "Coupon Bread",
+   "game_key": "igdb:530",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "oo1v6ew",
+   "author": "jaffa, kree",
+   "game_key": "igdb:73",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "p0x4g9r",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "p0x4gqr",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:126290",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "p0x4gqr",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:28552",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "p0x4gqr",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:356552",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "p0x4gqr",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:424",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "p0x4gqr",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:6801",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "qqe04mp",
+   "author": "Ole Nic",
+   "game_key": "igdb:733",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "qqe09mp",
+   "author": "Joe Wright",
+   "game_key": "igdb:143610",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "qqe09mp",
+   "author": "Joe Wright",
+   "game_key": "igdb:428",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "qqe09mp",
+   "author": "Joe Wright",
+   "game_key": "igdb:5550",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "qqe0zrm",
+   "author": "Fruits",
+   "game_key": "igdb:119171",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r76307k",
+   "author": "DiscordianGel",
+   "game_key": "igdb:1020",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r76307k",
+   "author": "DiscordianGel",
+   "game_key": "igdb:1039",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r76307k",
+   "author": "DiscordianGel",
+   "game_key": "igdb:236547",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r76309k",
+   "author": "EgoMaster",
+   "game_key": "igdb:19531",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "r7630xo",
+   "author": "PlatoKaramazov",
+   "game_key": "igdb:258775",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "r7630ze",
+   "author": "SeekerX",
+   "game_key": "igdb:14593",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "r7630ze",
+   "author": "SeekerX",
+   "game_key": "igdb:250616",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r7630ze",
+   "author": "SeekerX",
+   "game_key": "igdb:258775",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r7630ze",
+   "author": "SeekerX",
+   "game_key": "igdb:296831",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r7630ze",
+   "author": "SeekerX",
+   "game_key": "igdb:358537",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r7630ze",
+   "author": "SeekerX",
+   "game_key": "igdb:7423",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "r763j65",
+   "author": "Velox",
+   "game_key": "igdb:142803",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "r763j65",
+   "author": "Velox",
+   "game_key": "igdb:24",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r763j65",
+   "author": "Velox",
+   "game_key": "igdb:405460",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r763j65",
+   "author": "Velox",
+   "game_key": "title:xcom",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "r763jee",
+   "author": "cpt_freakout",
+   "game_key": "igdb:296831",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "r763zwl",
+   "author": "juan_h",
+   "game_key": "igdb:426713",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "r763zwl",
+   "author": "juan_h",
+   "game_key": "igdb:863",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "r763zxo",
+   "author": "Gbsod",
+   "game_key": "igdb:347633",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "vrzj9wm",
+   "author": "aoanla",
+   "game_key": "igdb:333",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzj9z3",
+   "author": "Tomato Can",
+   "game_key": "igdb:1924",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzj9z3",
+   "author": "Tomato Can",
+   "game_key": "igdb:213153",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzj9z3",
+   "author": "Tomato Can",
+   "game_key": "igdb:28",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzj9z3",
+   "author": "Tomato Can",
+   "game_key": "igdb:32009",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzj9z3",
+   "author": "Tomato Can",
+   "game_key": "igdb:7501",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "igdb:145099",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "igdb:196230",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "igdb:221740",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "igdb:328614",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "igdb:391920",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "igdb:406744",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "igdb:8965",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "title:ball fall dungeon crawl",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "title:conjoined",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "title:hold the gates",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "title:mortar and malady",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "vrzjg3e",
+   "author": "Mr_B",
+   "game_key": "title:null carrier",
+   "relation": "dropped"
+  },
+  {
+   "comment_id": "vrzjgle",
+   "author": "Lumière",
+   "game_key": "igdb:171215",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "vrzjgle",
+   "author": "Lumière",
+   "game_key": "igdb:18219",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "vrzjgle",
+   "author": "Lumière",
+   "game_key": "igdb:2003",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "w42y54j",
+   "author": "DEspresso",
+   "game_key": "igdb:219574",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "w42y54j",
+   "author": "DEspresso",
+   "game_key": "title:folded tables",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "w42ygxl",
+   "author": "elsparko",
+   "game_key": "igdb:153743",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "w42yjj4",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "w42yjqm",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:52189",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "w42yjqm",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:733",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "w42yjr0",
+   "author": "cpt_freakout",
+   "game_key": "title:dragon age",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "x9rw24p",
+   "author": "Tomato Can",
+   "game_key": "igdb:1924",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "x9rw24p",
+   "author": "Tomato Can",
+   "game_key": "igdb:213153",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "igdb:143610",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "igdb:191435",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "igdb:192840",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "igdb:23733",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "igdb:3041",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "igdb:360260",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "igdb:82373",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "x9rw2kp",
+   "author": "Saliken",
+   "game_key": "title:fell seal arbiter s mask",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "x9rw2m6",
+   "author": "cpt_freakout",
+   "game_key": "igdb:9789",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "x9rw2x1",
+   "author": "Elazul",
+   "game_key": "igdb:172425",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "x9rw2x1",
+   "author": "Elazul",
+   "game_key": "igdb:25623",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "x9rwgyg",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:331215",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "x9rwgyg",
+   "author": "Petar Zvezdanov",
+   "game_key": "igdb:52189",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "y31yx67",
+   "author": "kipue",
+   "game_key": "igdb:145828",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "y31yx67",
+   "author": "kipue",
+   "game_key": "igdb:282831",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "y31yx67",
+   "author": "kipue",
+   "game_key": "igdb:288741",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "y31yx67",
+   "author": "kipue",
+   "game_key": "igdb:405460",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "y31yxr1",
+   "author": "kipue",
+   "game_key": "igdb:171215",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yz0y",
+   "author": "EgoMaster",
+   "game_key": "igdb:110411",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "y31yz0y",
+   "author": "EgoMaster",
+   "game_key": "igdb:17807",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yz0y",
+   "author": "EgoMaster",
+   "game_key": "igdb:264412",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yz0y",
+   "author": "EgoMaster",
+   "game_key": "igdb:50212",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yz7y",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:17807",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yz7y",
+   "author": "wolfinthewoods",
+   "game_key": "igdb:264412",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yz7y",
+   "author": "wolfinthewoods",
+   "game_key": "title:out run",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yzl4",
+   "author": "PlatoKaramazov",
+   "game_key": "igdb:23323",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "y31yzl4",
+   "author": "PlatoKaramazov",
+   "game_key": "igdb:342158",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yzl4",
+   "author": "PlatoKaramazov",
+   "game_key": "igdb:494",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "y31yzl4",
+   "author": "PlatoKaramazov",
+   "game_key": "igdb:957",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "y31yzv7",
+   "author": "Mr_B",
+   "game_key": "igdb:385063",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "y31yzxr",
+   "author": "SpacemanSpiff",
+   "game_key": "igdb:52189",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "zp21e41",
+   "author": "Scurra",
+   "game_key": "igdb:1121",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "zp21e41",
+   "author": "Scurra",
+   "game_key": "igdb:1877",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "zp21e41",
+   "author": "Scurra",
+   "game_key": "igdb:215769",
+   "relation": "finished"
+  },
+  {
+   "comment_id": "zp21e41",
+   "author": "Scurra",
+   "game_key": "igdb:43",
+   "relation": "comparison"
+  },
+  {
+   "comment_id": "zp21ek2",
+   "author": "I_have_no_nose_but_I_must_sneeze",
+   "game_key": "igdb:122134",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "zp21ek2",
+   "author": "I_have_no_nose_but_I_must_sneeze",
+   "game_key": "igdb:316987",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "zp21ek2",
+   "author": "I_have_no_nose_but_I_must_sneeze",
+   "game_key": "igdb:331215",
+   "relation": "playing"
+  },
+  {
+   "comment_id": "zp21wgv",
+   "author": "RentalBeef",
+   "game_key": "igdb:1020",
+   "relation": "mentioned"
+  },
+  {
+   "comment_id": "zp21wgv",
+   "author": "RentalBeef",
+   "game_key": "igdb:52189",
+   "relation": "planning"
+  },
+  {
+   "comment_id": "zp21wgv",
+   "author": "RentalBeef",
+   "game_key": "igdb:980",
+   "relation": "mentioned"
+  }
+ ]
+}
