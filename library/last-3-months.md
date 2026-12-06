@@ -1,6 +1,6 @@
 # Last three months
 
-13 threads from 5 Sep 2026 to 28 Nov 2026 · 1553 games mentioned · [All weeks](index.md)
+13 threads from 5 Sep 2026 to 28 Nov 2026 · 1553 games mentioned · [Interactive chart](https://claudehenchoz.github.io/wappity/) · [All weeks](index.md)
 
 ## Rising and falling
 
@@ -10,6 +10,8 @@ The 20 most-mentioned games, ordered by the week they peaked.
   <source media="(prefers-color-scheme: dark)" srcset="charts/trends-dark.svg">
   <img alt="Heatmap of the most-mentioned games per weekly thread over the last three months; the stronger the blue, the more commenters named the game that week" src="charts/trends-light.svg">
 </picture>
+
+All 1553 games, searchable and sortable: **[interactive chart](https://claudehenchoz.github.io/wappity/)**.
 
 <details><summary>Weekly numbers (commenters naming each game)</summary>
 

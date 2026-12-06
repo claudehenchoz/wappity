@@ -2,7 +2,7 @@
 
   rps-games thread URL     process one thread, write CSVs to data/thread-<id>/
   rps-games weekly         find the newest thread(s), process them, update library/ and README.md
-  rps-games render         regenerate library/ markdown and the README block from library/data/
+  rps-games render         regenerate library/ (markdown, charts, interactive HTML) and the README block from library/data/
 """
 
 from __future__ import annotations
@@ -108,7 +108,7 @@ def main(argv: list[str] | None = None) -> None:
     _add_pipeline_opts(p)
     p.set_defaults(fn=cmd_weekly)
 
-    p = sub.add_parser("render", help="regenerate library markdown + README block (no network)")
+    p = sub.add_parser("render", help="regenerate library pages, charts + README block (no network)")
     p.set_defaults(fn=cmd_render)
 
     a = ap.parse_args(argv)

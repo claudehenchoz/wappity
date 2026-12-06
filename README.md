@@ -3,7 +3,7 @@
 <!-- library:start -->
 **Latest thread:** [#410 · 28 Nov 2026](library/weeks/2026-11-28-410.md) — Grand Theft Auto VI, Cyberpunk 2077, The Legend of Zelda: Ocarina of Time, 9 Kings, Death Stranding 2: On the Beach
 
-**Library:** [Last 3 months](library/last-3-months.md) · [All weeks](library/index.md)
+**Library:** [Last 3 months](library/last-3-months.md) · [Interactive chart](https://claudehenchoz.github.io/wappity/) · [All weeks](library/index.md)
 
 <a href="library/last-3-months.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="library/charts/trends-dark.svg">
@@ -21,7 +21,9 @@ RPS archive ─► newest thread ─► parse comments ─► DeepSeek extracts 
 
 A GitHub Action runs this every Thursday at 16:00 Swiss time on the previous weekend's thread.
 Each run adds a page to [`library/`](library/index.md), refreshes the
-[last-three-months view](library/last-3-months.md) and updates the links above.
+[last-three-months view](library/last-3-months.md) and updates the links above. It also deploys an
+[interactive chart](https://claudehenchoz.github.io/wappity/) of every game in the last three months to
+GitHub Pages.
 
 ## Requirements
 

@@ -74,3 +74,11 @@ jobs:
           latest=$(ls library/data | sort | tail -1 | sed 's/\.json$//')
           git commit -m "Update games library (${latest})"
           git push
+
+  pages:
+    needs: update
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

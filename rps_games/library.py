@@ -8,16 +8,20 @@ from __future__ import annotations
 
 import re
 from collections import defaultdict
+from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import chart
+from . import chart, interactive
 from .pipeline import PLAYED, WeekResult
 
 WINDOW_DAYS = 91
 TOP_N_ROLLING = 50
 README_START, README_END = "<!-- library:start -->", "<!-- library:end -->"
 CHART = "charts/trends"  # -> charts/trends-light.svg, charts/trends-dark.svg
+HTML = "last-3-months.html"  # interactive chart; deployed to GitHub Pages as index.html
+SITE_URL = "https://claudehenchoz.github.io/wappity/"
+REPO_URL = "https://github.com/claudehenchoz/wappity"  # absolute links from the Pages site back to the library
 
 
 # ---------------------------------------------------------------- helpers
@@ -126,35 +130,50 @@ CHART_ALT = ("Heatmap of the most-mentioned games per weekly thread over the las
              "the stronger the blue, the more commenters named the game that week")
 
 
-def rolling_page(weeks: list[WeekResult], grid: "chart.Grid") -> str:
+@dataclass
+class Stats:
+    """One game across the window; players/mentioners are unique commenters over all weeks."""
+    name: str = ""
+    year: int | None = None
+    players: set[str] = field(default_factory=set)
+    mentioners: set[str] = field(default_factory=set)
+    weeks: list[WeekResult] = field(default_factory=list)
+
+
+def window_stats(window: list[WeekResult]) -> dict[str, Stats]:
+    agg: dict[str, Stats] = defaultdict(Stats)
+    for w in window:
+        for g in w.games:
+            s = agg[g.key]
+            s.name, s.year = g.name, g.year  # latest week wins
+            s.weeks.append(w)
+        for m in w.mentions:
+            agg[m.game_key].mentioners.add(m.author)
+            if m.relation in PLAYED:
+                agg[m.game_key].players.add(m.author)
+    return dict(agg)
+
+
+def rolling_page(weeks: list[WeekResult], grid: "chart.Grid", stats: dict[str, Stats]) -> str:
     newest = weeks[-1]
     window = window_of(weeks)
 
-    agg: dict[str, dict] = defaultdict(lambda: {"players": set(), "mentioners": set(), "weeks": []})
-    names: dict[str, tuple[str, int | None]] = {}
-    for w in window:
-        for g in w.games:
-            names[g.key] = (g.name, g.year)  # latest week wins
-            agg[g.key]["weeks"].append(w)
-        for m in w.mentions:
-            agg[m.game_key]["mentioners"].add(m.author)
-            if m.relation in PLAYED:
-                agg[m.game_key]["players"].add(m.author)
-
-    ranked = sorted(agg.items(), key=lambda kv: (-len(kv[1]["players"]), -len(kv[1]["mentioners"]),
-                                                  -len(kv[1]["weeks"]), names[kv[0]][0].lower()))
+    ranked = sorted(stats.items(), key=lambda kv: (-len(kv[1].players), -len(kv[1].mentioners),
+                                                    -len(kv[1].weeks), kv[1].name.lower()))
     link = lambda w: f"[{label(w)}](weeks/{stem(w)}.md)"
     lines = [
         "# Last three months",
         "",
-        f"{len(window)} thread{'s' if len(window) != 1 else ''} from {day(window[0])} to {day(newest)} · {len(agg)} games mentioned · "
-        "[All weeks](index.md)",
+        f"{len(window)} thread{'s' if len(window) != 1 else ''} from {day(window[0])} to {day(newest)} · {len(stats)} games mentioned · "
+        f"[Interactive chart]({SITE_URL}) · [All weeks](index.md)",
         "",
         "## Rising and falling",
         "",
         f"The {len(grid.rows)} most-mentioned games, ordered by the week they peaked.",
         "",
         picture("", CHART_ALT),
+        "",
+        f"All {len(stats)} games, searchable and sortable: **[interactive chart]({SITE_URL})**.",
         "",
         "<details><summary>Weekly numbers (commenters naming each game)</summary>",
         "",
@@ -168,8 +187,8 @@ def rolling_page(weeks: list[WeekResult], grid: "chart.Grid") -> str:
         "|--:|---|--:|--:|--:|---|---|",
     ]
     for i, (key, s) in enumerate(ranked[:TOP_N_ROLLING], 1):
-        ws = s["weeks"]
-        lines.append(f"| {i} | {game_label(*names[key])} | {len(s['players'])} | {len(s['mentioners'])} | "
+        ws = s.weeks
+        lines.append(f"| {i} | {game_label(s.name, s.year)} | {len(s.players)} | {len(s.mentioners)} | "
                      f"{len(ws)} | {link(ws[0])} | {link(ws[-1])} |")
     if len(ranked) > TOP_N_ROLLING:
         lines += ["", f"…and {len(ranked) - TOP_N_ROLLING} more; see the weekly pages."]
@@ -203,7 +222,7 @@ def readme_block(weeks: list[WeekResult]) -> str:
         README_START,
         f"**Latest thread:** [{label(w)} · {day(w)}](library/weeks/{stem(w)}.md) — {top}",
         "",
-        "**Library:** [Last 3 months](library/last-3-months.md) · [All weeks](library/index.md)",
+        f"**Library:** [Last 3 months](library/last-3-months.md) · [Interactive chart]({SITE_URL}) · [All weeks](library/index.md)",
         "",
         f'<a href="library/last-3-months.md">{picture("library/", CHART_ALT)}</a>',
         README_END,
@@ -228,10 +247,14 @@ def render(lib: Path, readme: Path) -> int:
         prev = weeks[i - 1] if i else None
         nxt = weeks[i + 1] if i + 1 < len(weeks) else None
         _write(lib / "weeks" / f"{stem(w)}.md", week_page(w, prev, nxt))
-    grid = chart.build_grid(window_of(weeks))
+    window = window_of(weeks)
+    grid = chart.build_grid(window)
+    stats = window_stats(window)
     for mode in ("light", "dark"):
         _write(lib / f"{CHART}-{mode}.svg", chart.svg(grid, mode))
-    _write(lib / "last-3-months.md", rolling_page(weeks, grid))
+    _write(lib / "last-3-months.md", rolling_page(weeks, grid, stats))
+    _write(lib / HTML, interactive.page(window, stats, lambda w: f"{REPO_URL}/blob/main/library/weeks/{stem(w)}.md",
+                                        f"{REPO_URL}/blob/main/library/last-3-months.md"))
     _write(lib / "index.md", index_page(weeks))
     update_readme(readme, readme_block(weeks))
     return len(weeks)
