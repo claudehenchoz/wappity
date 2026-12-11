@@ -107,6 +107,12 @@
   "year": null,
   "method": "exact"
  },
+ "a i l a": {
+  "key": "igdb:252873",
+  "name": "A.I.L.A",
+  "year": 2025,
+  "method": "exact"
+ },
  "a plague tale": {
   "key": "igdb:27316",
   "name": "A Plague Tale: Innocence",
@@ -449,6 +455,12 @@
   "year": 2010,
   "method": "exact"
  },
+ "animal crossing new horizons": {
+  "key": "igdb:109462",
+  "name": "Animal Crossing: New Horizons",
+  "year": 2020,
+  "method": "exact"
+ },
  "animal well": {
   "key": "igdb:191435",
   "name": "Animal Well",
@@ -627,6 +639,18 @@
   "key": "igdb:152202",
   "name": "Avatar: Frontiers of Pandora",
   "year": 2023,
+  "method": "exact"
+ },
+ "avatar frontiers of pandora from the ashes": {
+  "key": "igdb:371949",
+  "name": "Avatar: Frontiers of Pandora - From the Ashes",
+  "year": 2025,
+  "method": "exact"
+ },
+ "avianos": {
+  "key": "igdb:318314",
+  "name": "Avianos",
+  "year": 2024,
   "method": "exact"
  },
  "avowed": {
@@ -923,6 +947,12 @@
   "year": 2019,
   "method": "llm"
  },
+ "block koala": {
+  "key": "igdb:318468",
+  "name": "Block Koala",
+  "year": 2024,
+  "method": "exact"
+ },
  "blood 2 the chosen": {
   "key": "igdb:11265",
   "name": "Blood II: The Chosen",
@@ -1013,6 +1043,24 @@
   "year": null,
   "method": "unresolved"
  },
+ "breath of fire": {
+  "key": "igdb:11617",
+  "name": "Breath of Fire",
+  "year": 1993,
+  "method": "llm"
+ },
+ "breath of fire 2": {
+  "key": "igdb:6337",
+  "name": "Breath of Fire II",
+  "year": 1994,
+  "method": "llm"
+ },
+ "breath of fire 4": {
+  "key": "igdb:1280",
+  "name": "Breath of Fire IV",
+  "year": 2000,
+  "method": "exact"
+ },
  "bridge command": {
   "key": "title:bridge command",
   "name": "Bridge Command",
@@ -1089,6 +1137,12 @@
   "key": "igdb:5761",
   "name": "Burnout 3: Takedown",
   "year": 2004,
+  "method": "exact"
+ },
+ "bushido ball": {
+  "key": "igdb:318661",
+  "name": "Bushido Ball",
+  "year": 2024,
   "method": "exact"
  },
  "buzz aldrin s race into space": {
@@ -1223,6 +1277,12 @@
   "year": 2025,
   "method": "exact"
  },
+ "cataclysm dark days ahead": {
+  "key": "igdb:18730",
+  "name": "Cataclysm: Dark Days Ahead",
+  "year": 2013,
+  "method": "exact"
+ },
  "catacomb 3 d": {
   "key": "igdb:8705",
   "name": "Catacomb 3-D",
@@ -1239,6 +1299,12 @@
   "key": "igdb:26968",
   "name": "Cayne",
   "year": 2017,
+  "method": "exact"
+ },
+ "celeste": {
+  "key": "igdb:26226",
+  "name": "Celeste",
+  "year": 2018,
   "method": "exact"
  },
  "celestial return": {
@@ -1318,6 +1384,12 @@
   "name": "Civilization",
   "year": null,
   "method": "unresolved"
+ },
+ "civilization 4": {
+  "key": "igdb:293",
+  "name": "Sid Meier's Civilization IV",
+  "year": 2005,
+  "method": "exact"
  },
  "civilization 5": {
   "key": "igdb:866",
@@ -1433,6 +1505,12 @@
   "year": 1977,
   "method": "llm"
  },
+ "combat mission battle for normandy": {
+  "key": "igdb:76473",
+  "name": "Combat Mission: Battle for Normandy",
+  "year": 2011,
+  "method": "exact"
+ },
  "command and conquer red alert 3": {
   "key": "igdb:959",
   "name": "Command & Conquer: Red Alert 3",
@@ -1527,6 +1605,12 @@
   "key": "igdb:143061",
   "name": "Coral Island",
   "year": 2023,
+  "method": "exact"
+ },
+ "corrypt": {
+  "key": "igdb:50797",
+  "name": "Corrypt",
+  "year": 2012,
   "method": "exact"
  },
  "costume quest 2": {
@@ -1637,6 +1721,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "crypt custodian": {
+  "key": "igdb:252362",
+  "name": "Crypt Custodian",
+  "year": 2024,
+  "method": "exact"
+ },
  "crypt of the necrodancer": {
   "key": "igdb:7886",
   "name": "Crypt of the NecroDancer",
@@ -1721,6 +1811,18 @@
   "year": 2010,
   "method": "exact"
  },
+ "danganronpa 2 goodbye despair": {
+  "key": "igdb:9694",
+  "name": "Danganronpa 2: Goodbye Despair",
+  "year": 2012,
+  "method": "exact"
+ },
+ "danganronpa trigger happy havoc": {
+  "key": "igdb:7842",
+  "name": "Danganronpa: Trigger Happy Havoc",
+  "year": 2010,
+  "method": "exact"
+ },
  "dark fall the journal": {
   "key": "igdb:9817",
   "name": "Dark Fall",
@@ -1731,6 +1833,12 @@
   "key": "igdb:2369",
   "name": "Dark Messiah of Might and Magic",
   "year": 2006,
+  "method": "exact"
+ },
+ "dark nights with poe and munro": {
+  "key": "igdb:118668",
+  "name": "Dark Nights with Poe and Munro",
+  "year": 2020,
   "method": "exact"
  },
  "dark souls": {
@@ -3119,6 +3227,12 @@
   "year": 2004,
   "method": "exact"
  },
+ "far cry 2": {
+  "key": "igdb:361",
+  "name": "Far Cry 2",
+  "year": 2008,
+  "method": "llm"
+ },
  "far cry 3": {
   "key": "igdb:529",
   "name": "Far Cry 3",
@@ -3227,6 +3341,12 @@
   "year": 2024,
   "method": "exact"
  },
+ "fez": {
+  "key": "igdb:1991",
+  "name": "Fez",
+  "year": 2012,
+  "method": "exact"
+ },
  "fields of mistria": {
   "key": "igdb:226035",
   "name": "Fields of Mistria",
@@ -3297,6 +3417,12 @@
   "key": "igdb:347121",
   "name": "Final Fantasy Tactics: The Ivalice Chronicles",
   "year": 2025,
+  "method": "exact"
+ },
+ "final fantasy tactics the war of the lions": {
+  "key": "igdb:394",
+  "name": "Final Fantasy Tactics: The War of the Lions",
+  "year": 2007,
   "method": "exact"
  },
  "final fantasy xii": {
@@ -3743,6 +3869,12 @@
   "year": 2013,
   "method": "exact"
  },
+ "get even": {
+  "key": "igdb:7350",
+  "name": "Get Even",
+  "year": 2017,
+  "method": "exact"
+ },
  "ghost of tsushima": {
   "key": "igdb:75235",
   "name": "Ghost of Tsushima",
@@ -3833,6 +3965,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "golden souls 2": {
+  "key": "igdb:140497",
+  "name": "Doom: The Golden Souls 2",
+  "year": 2018,
+  "method": "llm"
+ },
  "goldeneye 007": {
   "key": "igdb:1638",
   "name": "GoldenEye 007",
@@ -3899,6 +4037,12 @@
   "year": 2008,
   "method": "exact"
  },
+ "grand theft auto 4 the lost and damned": {
+  "key": "igdb:3265",
+  "name": "Grand Theft Auto IV: The Lost and Damned",
+  "year": 2009,
+  "method": "exact"
+ },
  "grand theft auto 5": {
   "key": "igdb:1020",
   "name": "Grand Theft Auto V",
@@ -3927,6 +4071,18 @@
   "key": "igdb:419172",
   "name": "Graveheart",
   "year": 2027,
+  "method": "exact"
+ },
+ "gravity rush": {
+  "key": "igdb:11701",
+  "name": "Gravity Rush",
+  "year": 2012,
+  "method": "exact"
+ },
+ "gravity rush 2": {
+  "key": "igdb:12528",
+  "name": "Gravity Rush 2",
+  "year": 2017,
   "method": "exact"
  },
  "gray zone warfare": {
@@ -4023,6 +4179,12 @@
   "key": "igdb:146417",
   "name": "Gunner, Heat, PC!",
   "year": 2022,
+  "method": "exact"
+ },
+ "gunpoint": {
+  "key": "igdb:3242",
+  "name": "Gunpoint",
+  "year": 2013,
   "method": "exact"
  },
  "guns of eschaton": {
@@ -4143,6 +4305,12 @@
   "key": "igdb:15894",
   "name": "Hearts of Iron IV",
   "year": 2016,
+  "method": "exact"
+ },
+ "heat signature": {
+  "key": "igdb:10160",
+  "name": "Heat Signature",
+  "year": 2017,
   "method": "exact"
  },
  "heaven does not respond": {
@@ -4355,6 +4523,12 @@
   "year": 2026,
   "method": "llm"
  },
+ "homeworld 3": {
+  "key": "igdb:122123",
+  "name": "Homeworld 3",
+  "year": 2024,
+  "method": "exact"
+ },
  "homeworld deserts of kharak": {
   "key": "igdb:15444",
   "name": "Homeworld: Deserts of Kharak",
@@ -4479,6 +4653,12 @@
   "key": "igdb:345443",
   "name": "Hozy",
   "year": 2026,
+  "method": "exact"
+ },
+ "hrot": {
+  "key": "igdb:135478",
+  "name": "Hrot",
+  "year": 2023,
   "method": "exact"
  },
  "human resource machine": {
@@ -4871,11 +5051,23 @@
   "year": 2025,
   "method": "exact"
  },
+ "kingdom come deliverance 2 blacksmithing dlc": {
+  "key": "title:kingdom come deliverance 2 blacksmithing dlc",
+  "name": "Kingdom Come: Deliverance II – Blacksmithing DLC",
+  "year": null,
+  "method": "unresolved"
+ },
  "kingdom come deliverance 2 legacy of the forge": {
   "key": "igdb:361887",
   "name": "Kingdom Come: Deliverance II: Legacy of the Forge",
   "year": 2025,
   "method": "exact"
+ },
+ "kingdom come deliverance 2 monastery dlc": {
+  "key": "title:kingdom come deliverance 2 monastery dlc",
+  "name": "Kingdom Come: Deliverance II – Monastery DLC",
+  "year": null,
+  "method": "unresolved"
  },
  "kingdom dungeon and hero": {
   "key": "igdb:274314",
@@ -5075,6 +5267,18 @@
   "year": 2020,
   "method": "exact"
  },
+ "legend of heroes trails in the sky fc": {
+  "key": "igdb:8986",
+  "name": "The Legend of Heroes: Trails in the Sky",
+  "year": 2004,
+  "method": "exact"
+ },
+ "legend of heroes trails in the sky sc": {
+  "key": "igdb:16665",
+  "name": "The Legend of Heroes: Trails in the Sky SC",
+  "year": 2006,
+  "method": "exact"
+ },
  "legend of heroes trails in the sky the 3rd": {
   "key": "igdb:28101",
   "name": "The Legend of Heroes: Trails in the Sky the 3rd",
@@ -5212,6 +5416,12 @@
   "name": "Ryuu ga Gotoku Ishin!",
   "year": 2014,
   "method": "llm"
+ },
+ "lil gator game": {
+  "key": "igdb:145796",
+  "name": "Lil Gator Game",
+  "year": 2022,
+  "method": "exact"
  },
  "limbo of the lost": {
   "key": "igdb:50390",
@@ -5675,6 +5885,12 @@
   "year": 2015,
   "method": "exact"
  },
+ "metal hellsinger": {
+  "key": "igdb:134560",
+  "name": "Metal: Hellsinger",
+  "year": 2022,
+  "method": "exact"
+ },
  "metaphor refantazio": {
   "key": "igdb:26602",
   "name": "Metaphor: ReFantazio",
@@ -5710,6 +5926,30 @@
   "name": "Metro: Last Light Redux",
   "year": 2014,
   "method": "exact"
+ },
+ "metro last light redux anna dlc": {
+  "key": "title:metro last light redux anna dlc",
+  "name": "Metro: Last Light Redux – Anna DLC",
+  "year": null,
+  "method": "unresolved"
+ },
+ "metro last light redux khan dlc": {
+  "key": "title:metro last light redux khan dlc",
+  "name": "Metro: Last Light Redux – Khan DLC",
+  "year": null,
+  "method": "unresolved"
+ },
+ "metro last light redux tower pack": {
+  "key": "title:metro last light redux tower pack",
+  "name": "Metro: Last Light Redux – Tower Pack",
+  "year": null,
+  "method": "unresolved"
+ },
+ "metroid": {
+  "key": "igdb:1101",
+  "name": "Metroid",
+  "year": 1987,
+  "method": "llm"
  },
  "metroid dread": {
   "key": "igdb:15698",
@@ -5879,6 +6119,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "mole": {
+  "key": "igdb:378189",
+  "name": "MOLE",
+  "year": 2026,
+  "method": "llm"
+ },
  "monkey island": {
   "key": "igdb:60",
   "name": "The Secret of Monkey Island",
@@ -5921,6 +6167,12 @@
   "year": 2014,
   "method": "llm"
  },
+ "mooncat": {
+  "key": "igdb:318309",
+  "name": "Mooncat",
+  "year": 2024,
+  "method": "exact"
+ },
  "moons of madness": {
   "key": "igdb:22499",
   "name": "Moons of Madness",
@@ -5962,6 +6214,18 @@
   "name": "2025: Mosaic Retrospective",
   "year": 2026,
   "method": "llm"
+ },
+ "moses and plato last train to clawville": {
+  "key": "igdb:283084",
+  "name": "Moses & Plato: Last Train to Clawville",
+  "year": 2026,
+  "method": "exact"
+ },
+ "moss moss": {
+  "key": "igdb:393732",
+  "name": "Moss Moss",
+  "year": 2026,
+  "method": "exact"
  },
  "mother zero": {
   "key": "igdb:323881",
@@ -6371,6 +6635,12 @@
   "year": 2001,
   "method": "llm"
  },
+ "onimusha": {
+  "key": "igdb:107292",
+  "name": "Onimusha: Warlords",
+  "year": 2019,
+  "method": "llm"
+ },
  "onimusha 3 demon siege": {
   "key": "igdb:11758",
   "name": "Onimusha 3: Demon Siege",
@@ -6381,6 +6651,12 @@
   "key": "igdb:325602",
   "name": "Onimusha: Way of the Sword",
   "year": 2026,
+  "method": "exact"
+ },
+ "ooo": {
+  "key": "igdb:181897",
+  "name": "Ooo",
+  "year": null,
   "method": "exact"
  },
  "operation na pali": {
@@ -6683,6 +6959,18 @@
   "year": 2020,
   "method": "exact"
  },
+ "petit planet": {
+  "key": "igdb:370095",
+  "name": "Petit Planet",
+  "year": 2026,
+  "method": "exact"
+ },
+ "phantom blade zero": {
+  "key": "igdb:250618",
+  "name": "Phantom Blade Zero",
+  "year": 2026,
+  "method": "exact"
+ },
  "phantom brigade": {
   "key": "igdb:69488",
   "name": "Phantom Brigade",
@@ -6887,6 +7175,12 @@
   "year": 1984,
   "method": "exact"
  },
+ "prism planet": {
+  "key": "igdb:432157",
+  "name": "Prism Planet",
+  "year": null,
+  "method": "exact"
+ },
  "probably stolen": {
   "key": "igdb:412177",
   "name": "Probably Stolen",
@@ -7055,6 +7349,12 @@
   "year": 2016,
   "method": "exact"
  },
+ "ragnarock": {
+  "key": "igdb:139399",
+  "name": "Ragnarock",
+  "year": 2021,
+  "method": "exact"
+ },
  "rain world": {
   "key": "igdb:14761",
   "name": "Rain World",
@@ -7077,6 +7377,12 @@
   "key": "igdb:314265",
   "name": "Reanimal",
   "year": 2026,
+  "method": "exact"
+ },
+ "rebel transmute": {
+  "key": "igdb:128766",
+  "name": "Rebel Transmute",
+  "year": 2024,
   "method": "exact"
  },
  "recettear an item shop s tale": {
@@ -7427,6 +7733,12 @@
   "year": 1999,
   "method": "exact"
  },
+ "rollerdrome": {
+  "key": "igdb:203366",
+  "name": "Rollerdrome",
+  "year": 2022,
+  "method": "exact"
+ },
  "roman sands re build": {
   "key": "igdb:229067",
   "name": "Roman Sands RE:Build",
@@ -7475,6 +7787,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "roottreemania": {
+  "key": "title:roottreemania",
+  "name": "Roottreemania",
+  "year": null,
+  "method": "unresolved"
+ },
  "roottrees are dead": {
   "key": "igdb:288983",
   "name": "The Roottrees Are Dead",
@@ -7498,6 +7816,12 @@
   "name": "Rule the Waves 3",
   "year": 2023,
   "method": "exact"
+ },
+ "runescape": {
+  "key": "igdb:5611",
+  "name": "RuneScape",
+  "year": 2001,
+  "method": "llm"
  },
  "running with rifles": {
   "key": "igdb:11584",
@@ -7709,6 +8033,12 @@
   "year": null,
   "method": "exact"
  },
+ "shadow empire": {
+  "key": "igdb:125692",
+  "name": "Shadow Empire",
+  "year": 2020,
+  "method": "exact"
+ },
  "shadow gambit the cursed crew": {
   "key": "igdb:233307",
   "name": "Shadow Gambit: The Cursed Crew",
@@ -7769,6 +8099,12 @@
   "year": 2013,
   "method": "exact"
  },
+ "shadowrun returns dead man s switch": {
+  "key": "title:shadowrun returns dead man s switch",
+  "name": "Shadowrun Returns: Dead Man's Switch",
+  "year": null,
+  "method": "unresolved"
+ },
  "shapez": {
   "key": "igdb:134826",
   "name": "Shapez",
@@ -7785,6 +8121,12 @@
   "key": "igdb:363332",
   "name": "Shards of Order",
   "year": 2026,
+  "method": "exact"
+ },
+ "sheepo": {
+  "key": "igdb:132631",
+  "name": "Sheepo",
+  "year": 2020,
   "method": "exact"
  },
  "shelves and sorcery tidy up the enchanted shop": {
@@ -7949,6 +8291,18 @@
   "year": 2000,
   "method": "llm"
  },
+ "sims 2": {
+  "key": "igdb:224",
+  "name": "The Sims 2",
+  "year": 2004,
+  "method": "llm"
+ },
+ "sims 3": {
+  "key": "igdb:260",
+  "name": "The Sims 3",
+  "year": 2009,
+  "method": "llm"
+ },
  "sims 4": {
   "key": "igdb:3212",
   "name": "The Sims 4",
@@ -7985,6 +8339,12 @@
   "year": 2024,
   "method": "exact"
  },
+ "skelethrone": {
+  "key": "igdb:228288",
+  "name": "Skelethrone: The Chronicles of Ericona",
+  "year": 2024,
+  "method": "llm"
+ },
  "skills and raids": {
   "key": "igdb:391920",
   "name": "Skills & Raids",
@@ -8015,6 +8375,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "sleep awake": {
+  "key": "igdb:305012",
+  "name": "Sleep Awake",
+  "year": 2025,
+  "method": "exact"
+ },
  "sleeping dogs": {
   "key": "igdb:1267",
   "name": "Sleeping Dogs",
@@ -8037,6 +8403,12 @@
   "key": "igdb:152243",
   "name": "Slime Rancher 2",
   "year": 2025,
+  "method": "exact"
+ },
+ "slitterhead": {
+  "key": "igdb:185248",
+  "name": "Slitterhead",
+  "year": 2024,
   "method": "exact"
  },
  "slow roads": {
@@ -8327,6 +8699,12 @@
   "year": 2017,
   "method": "exact"
  },
+ "star wars 10 wing": {
+  "key": "igdb:168",
+  "name": "Star Wars: X-Wing",
+  "year": 1993,
+  "method": "exact"
+ },
  "star wars episode i racer": {
   "key": "igdb:154",
   "name": "Star Wars: Episode I - Racer",
@@ -8495,6 +8873,12 @@
   "year": 2025,
   "method": "exact"
  },
+ "static dread the submarine": {
+  "key": "igdb:376689",
+  "name": "Static Dread: The Submarine",
+  "year": 2026,
+  "method": "exact"
+ },
  "station to station": {
   "key": "igdb:250155",
   "name": "Station to Station",
@@ -8639,6 +9023,18 @@
   "year": 2018,
   "method": "exact"
  },
+ "sucker for love": {
+  "key": "igdb:186818",
+  "name": "Sucker for Love: First Date",
+  "year": 2022,
+  "method": "llm"
+ },
+ "sucker for love crush landing": {
+  "key": "igdb:352990",
+  "name": "Sucker for Love: Crush Landing",
+  "year": 2026,
+  "method": "exact"
+ },
  "sudokiller": {
   "key": "igdb:417211",
   "name": "Sudokiller",
@@ -8703,6 +9099,12 @@
   "key": "igdb:261688",
   "name": "Summerhouse",
   "year": 2024,
+  "method": "exact"
+ },
+ "sundog frozen legacy": {
+  "key": "igdb:15380",
+  "name": "Sundog: Frozen Legacy",
+  "year": 1984,
   "method": "exact"
  },
  "sunless sea": {
@@ -8957,6 +9359,12 @@
   "year": 2007,
   "method": "exact"
  },
+ "team fortress classic": {
+  "key": "igdb:6359",
+  "name": "Team Fortress Classic",
+  "year": 1999,
+  "method": "exact"
+ },
  "teardown": {
   "key": "igdb:122666",
   "name": "Teardown",
@@ -9071,6 +9479,12 @@
   "year": null,
   "method": "exact"
  },
+ "thank goodness you re here": {
+  "key": "igdb:262538",
+  "name": "Thank Goodness You're Here!",
+  "year": 2024,
+  "method": "exact"
+ },
  "thank you bus driver": {
   "key": "igdb:416605",
   "name": "Thank You Bus Driver",
@@ -9095,10 +9509,40 @@
   "year": 2026,
   "method": "exact"
  },
+ "thief": {
+  "key": "igdb:4",
+  "name": "Thief",
+  "year": 2014,
+  "method": "llm"
+ },
  "thief 2 the metal age": {
   "key": "igdb:1",
   "name": "Thief II: The Metal Age",
   "year": 2000,
+  "method": "exact"
+ },
+ "thief deadly shadows": {
+  "key": "igdb:3",
+  "name": "Thief: Deadly Shadows",
+  "year": 2004,
+  "method": "exact"
+ },
+ "thief gold": {
+  "key": "igdb:9227",
+  "name": "Thief Gold",
+  "year": 1999,
+  "method": "exact"
+ },
+ "thief remastered": {
+  "key": "igdb:405156",
+  "name": "Thief: The Dark Project Remastered",
+  "year": 2026,
+  "method": "llm"
+ },
+ "thief the dark project remastered": {
+  "key": "igdb:405156",
+  "name": "Thief: The Dark Project Remastered",
+  "year": 2026,
   "method": "exact"
  },
  "thimbleweed park": {
@@ -9532,6 +9976,12 @@
   "name": "UFO 50",
   "year": 2024,
   "method": "exact"
+ },
+ "ufo enemy unknown": {
+  "key": "title:ufo enemy unknown",
+  "name": "UFO: Enemy Unknown",
+  "year": null,
+  "method": "unresolved"
  },
  "ultima": {
   "key": "igdb:7414",
@@ -10083,6 +10533,12 @@
   "key": "igdb:400710",
   "name": "Winhack 95",
   "year": 2026,
+  "method": "exact"
+ },
+ "winter burrow": {
+  "key": "igdb:305156",
+  "name": "Winter Burrow",
+  "year": 2025,
   "method": "exact"
  },
  "witch cabin cleanup": {

@@ -1,7 +1,7 @@
 # rps-games
 
 <!-- library:start -->
-**Latest thread:** [#410 · 28 Nov 2026](library/weeks/2026-11-28-410.md) — Grand Theft Auto VI, Cyberpunk 2077, The Legend of Zelda: Ocarina of Time, 9 Kings, Death Stranding 2: On the Beach
+**Latest thread:** [#411 · 5 Dec 2026](library/weeks/2026-12-05-411.md) — Grand Theft Auto VI, Thief: The Dark Project Remastered, Grand Theft Auto IV, Monomoon, Grand Theft Auto V
 
 **Library:** [Last 3 months](library/last-3-months.md) · [Interactive chart](https://claudehenchoz.github.io/wappity/) · [All weeks](library/index.md)
 
