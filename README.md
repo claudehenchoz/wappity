@@ -1,7 +1,7 @@
 # rps-games
 
 <!-- library:start -->
-**Latest thread:** [#411 · 5 Dec 2026](library/weeks/2026-12-05-411.md) — Grand Theft Auto VI, Thief: The Dark Project Remastered, Grand Theft Auto IV, Monomoon, Grand Theft Auto V
+**Latest thread:** [#412 · 12 Dec 2026](library/weeks/2026-12-12-412.md) — Thief: The Dark Project Remastered, Exodus, Grand Theft Auto VI, Queen's Domain, Euro Truck Simulator 2
 
 **Library:** [Last 3 months](library/last-3-months.md) · [Interactive chart](https://claudehenchoz.github.io/wappity/) · [All weeks](library/index.md)
 

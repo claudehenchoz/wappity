@@ -131,6 +131,12 @@
   "year": 2023,
   "method": "exact"
  },
+ "a wasteland full of cats": {
+  "key": "igdb:434091",
+  "name": "A Wasteland Full of Cats",
+  "year": 2026,
+  "method": "exact"
+ },
  "abiotic factor": {
   "key": "igdb:219126",
   "name": "Abiotic Factor",
@@ -147,6 +153,12 @@
   "key": "igdb:411093",
   "name": "Abyssal Lapidary",
   "year": null,
+  "method": "exact"
+ },
+ "abzu": {
+  "key": "igdb:7352",
+  "name": "Abzu",
+  "year": 2016,
   "method": "exact"
  },
  "ace attorney": {
@@ -233,6 +245,12 @@
   "year": 2014,
   "method": "exact"
  },
+ "adventures of samsara": {
+  "key": "igdb:348638",
+  "name": "Adventure of Samsara",
+  "year": 2025,
+  "method": "fuzzy"
+ },
  "adventures of sir kicksalot": {
   "key": "igdb:270172",
   "name": "The Adventures of Sir Kicksalot",
@@ -245,6 +263,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "adventures of willy beamish": {
+  "key": "igdb:2205",
+  "name": "The Adventures of Willy Beamish",
+  "year": 1991,
+  "method": "exact"
+ },
  "aeromachina": {
   "key": "igdb:331613",
   "name": "Aeromachina",
@@ -255,6 +279,12 @@
   "key": "igdb:335238",
   "name": "Aether & Iron",
   "year": 2026,
+  "method": "exact"
+ },
+ "affogato": {
+  "key": "igdb:210654",
+  "name": "Affogato",
+  "year": 2023,
   "method": "exact"
  },
  "age of decadence": {
@@ -359,6 +389,12 @@
   "year": null,
   "method": "exact"
  },
+ "alien trilogy": {
+  "key": "igdb:6825",
+  "name": "Alien Trilogy",
+  "year": 1996,
+  "method": "exact"
+ },
  "aliens fireteam elite 2": {
   "key": "igdb:400824",
   "name": "Aliens: Fireteam Elite 2",
@@ -455,6 +491,18 @@
   "year": 2010,
   "method": "exact"
  },
+ "angeline era": {
+  "key": "igdb:252768",
+  "name": "Angeline Era",
+  "year": 2025,
+  "method": "exact"
+ },
+ "animal crossing": {
+  "key": "igdb:2655",
+  "name": "Animal Crossing",
+  "year": 2002,
+  "method": "exact"
+ },
  "animal crossing new horizons": {
   "key": "igdb:109462",
   "name": "Animal Crossing: New Horizons",
@@ -507,6 +555,12 @@
   "key": "igdb:5539",
   "name": "Archon",
   "year": 1983,
+  "method": "exact"
+ },
+ "arctico": {
+  "key": "igdb:116599",
+  "name": "Arctico",
+  "year": 2022,
   "method": "exact"
  },
  "arma": {
@@ -677,6 +731,12 @@
   "year": 2023,
   "method": "exact"
  },
+ "backpack battles": {
+  "key": "igdb:253659",
+  "name": "Backpack Battles",
+  "year": 2025,
+  "method": "exact"
+ },
  "balance of power": {
   "key": "igdb:11935",
   "name": "Balance of Power: Geopolitics in the Nuclear Age",
@@ -747,6 +807,12 @@
   "key": "igdb:133408",
   "name": "Banners of Ruin",
   "year": 2021,
+  "method": "exact"
+ },
+ "banquet for fools": {
+  "key": "igdb:318079",
+  "name": "Banquet for Fools",
+  "year": 2026,
   "method": "exact"
  },
  "barbarian": {
@@ -904,6 +970,12 @@
   "name": "BioShock",
   "year": 2007,
   "method": "llm"
+ },
+ "bioshock remake": {
+  "key": "title:bioshock remake",
+  "name": "BioShock Remake",
+  "year": null,
+  "method": "unresolved"
  },
  "birdwatching notebook": {
   "key": "igdb:377414",
@@ -1373,6 +1445,12 @@
   "year": 2022,
   "method": "exact"
  },
+ "citizen sleeper 2": {
+  "key": "igdb:252853",
+  "name": "Citizen Sleeper 2: Starward Vector",
+  "year": 2025,
+  "method": "llm"
+ },
  "citizen sleeper 2 starward vector": {
   "key": "igdb:252853",
   "name": "Citizen Sleeper 2: Starward Vector",
@@ -1475,6 +1553,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "coffee asteroid": {
+  "key": "title:coffee asteroid",
+  "name": "Coffee Asteroid",
+  "year": null,
+  "method": "unresolved"
+ },
  "coffee talk episode 2 hibiscus and butterfly": {
   "key": "igdb:186528",
   "name": "Coffee Talk: Episode 2 - Hibiscus & Butterfly",
@@ -1492,6 +1576,12 @@
   "name": "Colin McRae: Dirt 2",
   "year": 2009,
   "method": "llm"
+ },
+ "colony ship": {
+  "key": "igdb:129128",
+  "name": "Colony Ship: A Post-Earth Role Playing Game",
+  "year": 2023,
+  "method": "exact"
  },
  "colony ship a post earth role playing game": {
   "key": "igdb:129128",
@@ -1523,6 +1613,12 @@
   "year": 2020,
   "method": "exact"
  },
+ "commander keen": {
+  "key": "igdb:93840",
+  "name": "Commander Keen Complete Pack",
+  "year": 1990,
+  "method": "llm"
+ },
  "commandos": {
   "key": "title:commandos",
   "name": "Commandos",
@@ -1533,6 +1629,12 @@
   "key": "igdb:654",
   "name": "Company of Heroes",
   "year": 2006,
+  "method": "exact"
+ },
+ "conan the black pyramid": {
+  "key": "igdb:429372",
+  "name": "Conan: The Black Pyramid",
+  "year": null,
   "method": "exact"
  },
  "condemned criminal origins": {
@@ -1611,6 +1713,12 @@
   "key": "igdb:50797",
   "name": "Corrypt",
   "year": 2012,
+  "method": "exact"
+ },
+ "corsair cove": {
+  "key": "igdb:398638",
+  "name": "Corsair Cove",
+  "year": 2026,
   "method": "exact"
  },
  "costume quest 2": {
@@ -1798,6 +1906,12 @@
   "name": "Cyberpunk 2077: Phantom Liberty",
   "year": 2023,
   "method": "exact"
+ },
+ "cyberpunk night city stories": {
+  "key": "title:cyberpunk night city stories",
+  "name": "Cyberpunk: Night City Stories",
+  "year": null,
+  "method": "unresolved"
  },
  "dag": {
   "key": "title:dag",
@@ -2057,6 +2171,12 @@
   "year": 2020,
   "method": "exact"
  },
+ "deep rock galactic rogue core": {
+  "key": "igdb:270354",
+  "name": "Deep Rock Galactic: Rogue Core",
+  "year": 2026,
+  "method": "exact"
+ },
  "deep rock galactic survivor": {
   "key": "igdb:240556",
   "name": "Deep Rock Galactic: Survivor",
@@ -2165,6 +2285,12 @@
   "year": 2011,
   "method": "exact"
  },
+ "deus ex invisible war": {
+  "key": "igdb:42",
+  "name": "Deus Ex: Invisible War",
+  "year": 2003,
+  "method": "exact"
+ },
  "deus ex mankind divided": {
   "key": "igdb:9498",
   "name": "Deus Ex: Mankind Divided",
@@ -2212,6 +2338,12 @@
   "name": "Diablo III",
   "year": 2012,
   "method": "exact"
+ },
+ "diablo 4": {
+  "key": "igdb:125165",
+  "name": "Diablo IV",
+  "year": 2023,
+  "method": "llm"
  },
  "dice have no eyes": {
   "key": "igdb:399433",
@@ -2361,6 +2493,12 @@
   "key": "igdb:138722",
   "name": "Distant Worlds 2",
   "year": 2022,
+  "method": "exact"
+ },
+ "doloc town": {
+  "key": "igdb:235852",
+  "name": "Doloc Town",
+  "year": 2026,
   "method": "exact"
  },
  "dominions": {
@@ -2615,6 +2753,18 @@
   "year": 1996,
   "method": "llm"
  },
+ "dune": {
+  "key": "igdb:85",
+  "name": "Dune",
+  "year": 1992,
+  "method": "llm"
+ },
+ "dune 2": {
+  "key": "igdb:86",
+  "name": "Dune II: The Building of a Dynasty",
+  "year": 1992,
+  "method": "exact"
+ },
  "dungeon crawl stone soup": {
   "key": "igdb:16983",
   "name": "Dungeon Crawl Stone Soup",
@@ -2674,6 +2824,12 @@
   "name": "Dwarf Fortress",
   "year": 2022,
   "method": "llm"
+ },
+ "dwarrf a pinball roguelike": {
+  "key": "igdb:342593",
+  "name": "Dwarrf: A Pinball Roguelike",
+  "year": 2026,
+  "method": "exact"
  },
  "dying light": {
   "key": "igdb:3042",
@@ -2879,6 +3035,12 @@
   "year": 2021,
   "method": "exact"
  },
+ "encroacher snakes": {
+  "key": "igdb:413004",
+  "name": "Encroacher: Snakes",
+  "year": 2026,
+  "method": "exact"
+ },
  "enderal forgotten stories": {
   "key": "igdb:109367",
   "name": "Enderal: Forgotten Stories",
@@ -3029,11 +3191,23 @@
   "year": 2015,
   "method": "exact"
  },
+ "exark": {
+  "key": "igdb:346991",
+  "name": "Exark",
+  "year": 2026,
+  "method": "exact"
+ },
  "excavation of hob s barrow": {
   "key": "igdb:210665",
   "name": "The Excavation of Hob's Barrow",
   "year": 2022,
   "method": "exact"
+ },
+ "exodus": {
+  "key": "igdb:279621",
+  "name": "Exodus",
+  "year": 2027,
+  "method": "llm"
  },
  "expeditions conquistador": {
   "key": "igdb:16523",
@@ -3563,6 +3737,18 @@
   "year": null,
   "method": "exact"
  },
+ "foosball manager": {
+  "key": "igdb:406042",
+  "name": "Foosball Manager",
+  "year": 2026,
+  "method": "exact"
+ },
+ "football manager": {
+  "key": "igdb:365487",
+  "name": "Football Manager 26",
+  "year": 2025,
+  "method": "llm"
+ },
  "football manager 27": {
   "key": "igdb:420884",
   "name": "Football Manager 27",
@@ -3893,6 +4079,12 @@
   "year": 2020,
   "method": "exact"
  },
+ "ghosts n goblins": {
+  "key": "igdb:39048",
+  "name": "Ghosts 'n Goblins",
+  "year": 1986,
+  "method": "llm"
+ },
  "ginger": {
   "key": "igdb:328946",
   "name": "Ginger",
@@ -4163,6 +4355,12 @@
   "year": 2025,
   "method": "exact"
  },
+ "guild wars 3": {
+  "key": "igdb:404694",
+  "name": "Guild Wars 3",
+  "year": null,
+  "method": "exact"
+ },
  "guilty gear 10 advance edition": {
   "key": "igdb:49168",
   "name": "Guilty Gear X: Advance Edition",
@@ -4245,6 +4443,12 @@
   "key": "igdb:6738",
   "name": "Half-Life: Decay",
   "year": 2001,
+  "method": "exact"
+ },
+ "halls of torment": {
+  "key": "igdb:235846",
+  "name": "Halls of Torment",
+  "year": 2024,
   "method": "exact"
  },
  "halo": {
@@ -4517,6 +4721,12 @@
   "year": 2025,
   "method": "llm"
  },
+ "hollow knight silksong sea of sorrows": {
+  "key": "igdb:381684",
+  "name": "Hollow Knight: Silksong - Sea of Sorrow",
+  "year": 2026,
+  "method": "fuzzy"
+ },
  "hollowing": {
   "key": "igdb:419039",
   "name": "The Hollowing",
@@ -4739,6 +4949,12 @@
   "year": 2023,
   "method": "exact"
  },
+ "inayah life after gods": {
+  "key": "igdb:317838",
+  "name": "Inayah: Life after Gods",
+  "year": 2025,
+  "method": "exact"
+ },
  "inazuma eleven victory road": {
   "key": "igdb:72812",
   "name": "Inazuma Eleven: Victory Road",
@@ -4853,6 +5069,12 @@
   "year": 2025,
   "method": "exact"
  },
+ "iron frontier": {
+  "key": "igdb:224787",
+  "name": "Iron Frontier",
+  "year": 2026,
+  "method": "exact"
+ },
  "iron nest": {
   "key": "igdb:377917",
   "name": "Iron Nest: Heavy Turret Simulator",
@@ -4928,6 +5150,12 @@
  "jump space": {
   "key": "igdb:130421",
   "name": "Jump Space",
+  "year": 2025,
+  "method": "exact"
+ },
+ "jurassic world evolution 3": {
+  "key": "igdb:347650",
+  "name": "Jurassic World Evolution 3",
   "year": 2025,
   "method": "exact"
  },
@@ -5021,10 +5249,52 @@
   "year": 1990,
   "method": "llm"
  },
+ "king s quest 2 romancing the throne": {
+  "key": "igdb:852",
+  "name": "King's Quest II: Romancing the Throne",
+  "year": 1985,
+  "method": "exact"
+ },
+ "king s quest 3 to heir is human": {
+  "key": "igdb:893",
+  "name": "King's Quest III: To Heir Is Human",
+  "year": 1986,
+  "method": "exact"
+ },
+ "king s quest 4 the perils of rosella": {
+  "key": "igdb:744",
+  "name": "King's Quest IV: The Perils of Rosella",
+  "year": 1988,
+  "method": "exact"
+ },
+ "king s quest 5 absence makes the heart go yonder": {
+  "key": "igdb:2238",
+  "name": "King's Quest V: Absence Makes the Heart Go Yonder!",
+  "year": 1990,
+  "method": "llm"
+ },
  "king s quest 6 heir today gone tomorrow": {
   "key": "igdb:7501",
   "name": "King's Quest VI: Heir Today, Gone Tomorrow",
   "year": 1992,
+  "method": "exact"
+ },
+ "king s quest 7 the princeless bride": {
+  "key": "igdb:7514",
+  "name": "King's Quest VII: The Princeless Bride",
+  "year": 1994,
+  "method": "exact"
+ },
+ "king s quest 8 mask of eternity": {
+  "key": "igdb:7528",
+  "name": "King's Quest VIII: The Mask of Eternity",
+  "year": 1998,
+  "method": "fuzzy"
+ },
+ "king s quest i quest for the crown": {
+  "key": "igdb:132065",
+  "name": "King's Quest I: Quest for the Crown",
+  "year": 2001,
   "method": "exact"
  },
  "king s quest quest for the crown": {
@@ -5243,6 +5513,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "ledgerbound": {
+  "key": "igdb:347856",
+  "name": "Ledgerbound",
+  "year": 2026,
+  "method": "exact"
+ },
  "legacy of kain defiance": {
   "key": "igdb:5901",
   "name": "Legacy of Kain: Defiance",
@@ -5260,6 +5536,12 @@
   "name": "Legend of Grimrock",
   "year": 2012,
   "method": "exact"
+ },
+ "legend of heroes nayuta boundless trails": {
+  "key": "title:legend of heroes nayuta boundless trails",
+  "name": "The Legend of Heroes: Nayuta - Boundless Trails",
+  "year": null,
+  "method": "unresolved"
  },
  "legend of heroes trails from zero": {
   "key": "igdb:23322",
@@ -5381,6 +5663,12 @@
   "year": 1992,
   "method": "llm"
  },
+ "lexispell": {
+  "key": "igdb:376482",
+  "name": "Lexispell",
+  "year": 2026,
+  "method": "exact"
+ },
  "librarian": {
   "key": "igdb:172292",
   "name": "Librarian",
@@ -5450,6 +5738,12 @@
  "little rocket lab": {
   "key": "igdb:325176",
   "name": "Little Rocket Lab",
+  "year": 2025,
+  "method": "exact"
+ },
+ "little witch in the woods": {
+  "key": "igdb:130577",
+  "name": "Little Witch in the Woods",
   "year": 2025,
   "method": "exact"
  },
@@ -5535,6 +5829,12 @@
   "key": "igdb:224629",
   "name": "Lost and Found Co.",
   "year": 2026,
+  "method": "exact"
+ },
+ "lost eidolons veil of the witch": {
+  "key": "igdb:261627",
+  "name": "Lost Eidolons: Veil of the Witch",
+  "year": 2025,
   "method": "exact"
  },
  "lost spaceship": {
@@ -5674,6 +5974,12 @@
   "name": "Map Map: A Game About Maps",
   "year": 2026,
   "method": "exact"
+ },
+ "marathon": {
+  "key": "igdb:250630",
+  "name": "Marathon",
+  "year": 2026,
+  "method": "llm"
  },
  "mario kart": {
   "key": "title:mario kart",
@@ -6047,6 +6353,12 @@
   "year": 2027,
   "method": "exact"
  },
+ "milki delivery co": {
+  "key": "title:milki delivery co",
+  "name": "Milki Delivery Co.",
+  "year": null,
+  "method": "unresolved"
+ },
  "mina the hollower": {
   "key": "igdb:189781",
   "name": "Mina the Hollower",
@@ -6125,6 +6437,12 @@
   "year": 2026,
   "method": "llm"
  },
+ "money for girls amortized": {
+  "key": "igdb:412048",
+  "name": "Money for Girls: Amortized",
+  "year": 2026,
+  "method": "exact"
+ },
  "monkey island": {
   "key": "igdb:60",
   "name": "The Secret of Monkey Island",
@@ -6155,10 +6473,34 @@
   "year": 2022,
   "method": "llm"
  },
+ "monster hunter stories 3": {
+  "key": "igdb:358525",
+  "name": "Monster Hunter Stories 3: Twisted Reflection",
+  "year": 2026,
+  "method": "exact"
+ },
+ "monster hunter wilds": {
+  "key": "igdb:279661",
+  "name": "Monster Hunter Wilds",
+  "year": 2025,
+  "method": "exact"
+ },
+ "monster prom 3 monster roadtrip": {
+  "key": "igdb:198860",
+  "name": "Monster Prom 3: Monster Roadtrip",
+  "year": 2022,
+  "method": "exact"
+ },
  "monster train": {
   "key": "igdb:129483",
   "name": "Monster Train",
   "year": 2020,
+  "method": "exact"
+ },
+ "monster train 2": {
+  "key": "igdb:332273",
+  "name": "Monster Train 2",
+  "year": 2025,
   "method": "exact"
  },
  "monument valley": {
@@ -6209,6 +6551,12 @@
   "year": null,
   "method": "unresolved"
  },
+ "mosaic of the strange": {
+  "key": "igdb:345024",
+  "name": "Mosaic of the Strange",
+  "year": 2025,
+  "method": "exact"
+ },
  "mosaic retrospective": {
   "key": "igdb:396466",
   "name": "2025: Mosaic Retrospective",
@@ -6245,10 +6593,22 @@
   "year": 2008,
   "method": "exact"
  },
+ "mouseward": {
+  "key": "igdb:372356",
+  "name": "Mouseward",
+  "year": null,
+  "method": "exact"
+ },
  "mr records": {
   "key": "igdb:404712",
   "name": "Mr. Records",
   "year": 2027,
+  "method": "exact"
+ },
+ "mummy sandbox": {
+  "key": "igdb:175883",
+  "name": "Mummy Sandbox",
+  "year": 2021,
   "method": "exact"
  },
  "murder of ava monroe": {
@@ -6377,6 +6737,18 @@
   "year": 2021,
   "method": "llm"
  },
+ "newzealand story": {
+  "key": "igdb:7628",
+  "name": "The NewZealand Story",
+  "year": 1988,
+  "method": "llm"
+ },
+ "neyyah": {
+  "key": "igdb:133474",
+  "name": "Neyyah",
+  "year": 2025,
+  "method": "exact"
+ },
  "nier automata": {
   "key": "title:nier automata",
   "name": "NieR: Automata",
@@ -6424,6 +6796,12 @@
   "name": "Ninja Gaiden II",
   "year": 2008,
   "method": "llm"
+ },
+ "nioh": {
+  "key": "igdb:12571",
+  "name": "Nioh",
+  "year": 2017,
+  "method": "exact"
  },
  "nioh 2": {
   "key": "igdb:103330",
@@ -6623,6 +7001,12 @@
   "year": 1999,
   "method": "llm"
  },
+ "one more core": {
+  "key": "igdb:399868",
+  "name": "One More Core",
+  "year": null,
+  "method": "exact"
+ },
  "one night stand": {
   "key": "igdb:25776",
   "name": "One Night Stand",
@@ -6650,6 +7034,12 @@
  "onimusha way of the sword": {
   "key": "igdb:325602",
   "name": "Onimusha: Way of the Sword",
+  "year": 2026,
+  "method": "exact"
+ },
+ "only droid": {
+  "key": "igdb:403632",
+  "name": "The Only Droid",
   "year": 2026,
   "method": "exact"
  },
@@ -6899,6 +7289,12 @@
   "year": 2020,
   "method": "exact"
  },
+ "pathologic": {
+  "key": "igdb:8074",
+  "name": "Pathologic",
+  "year": 2005,
+  "method": "exact"
+ },
  "pax nova": {
   "key": "igdb:111043",
   "name": "Pax Nova",
@@ -6916,6 +7312,12 @@
   "name": "Peak",
   "year": 2025,
   "method": "llm"
+ },
+ "peglin": {
+  "key": "igdb:133512",
+  "name": "Peglin",
+  "year": 2024,
+  "method": "exact"
  },
  "pendragon": {
   "key": "igdb:132903",
@@ -7001,6 +7403,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "piece and quiet": {
+  "key": "igdb:430769",
+  "name": "Piece and Quiet: A Stained Glass Restoration",
+  "year": 2026,
+  "method": "llm"
+ },
  "pikmin": {
   "key": "igdb:2239",
   "name": "Pikmin",
@@ -7030,6 +7438,12 @@
   "name": "Pistol Whip",
   "year": 2019,
   "method": "exact"
+ },
+ "pixelpuzzle": {
+  "key": "title:pixelpuzzle",
+  "name": "PixelPuzzle",
+  "year": null,
+  "method": "unresolved"
  },
  "pizza tower": {
   "key": "igdb:135818",
@@ -7655,7 +8069,19 @@
   "year": 2013,
   "method": "exact"
  },
+ "risk of rain 2": {
+  "key": "igdb:28512",
+  "name": "Risk of Rain 2",
+  "year": 2020,
+  "method": "exact"
+ },
  "riven": {
+  "key": "igdb:238",
+  "name": "Riven: The Sequel to Myst",
+  "year": 1997,
+  "method": "llm"
+ },
+ "riven the sequel to myst": {
   "key": "igdb:238",
   "name": "Riven: The Sequel to Myst",
   "year": 1997,
@@ -7677,6 +8103,12 @@
   "key": "igdb:314239",
   "name": "RoadCraft",
   "year": 2025,
+  "method": "exact"
+ },
+ "roadwarden": {
+  "key": "igdb:118875",
+  "name": "Roadwarden",
+  "year": 2022,
   "method": "exact"
  },
  "robin hood the legend of sherwood": {
@@ -7925,6 +8357,12 @@
   "year": 2026,
   "method": "llm"
  },
+ "sea of sorrows": {
+  "key": "title:sea of sorrows",
+  "name": "Sea of Sorrows",
+  "year": null,
+  "method": "unresolved"
+ },
  "sea of stars": {
   "key": "igdb:131890",
   "name": "Sea of Stars",
@@ -8075,6 +8513,18 @@
   "year": 2013,
   "method": "llm"
  },
+ "shadowcaster": {
+  "key": "igdb:8691",
+  "name": "ShadowCaster",
+  "year": 1993,
+  "method": "llm"
+ },
+ "shadowhand": {
+  "key": "igdb:18690",
+  "name": "Shadowhand",
+  "year": 2017,
+  "method": "exact"
+ },
  "shadowrun": {
   "key": "igdb:3020",
   "name": "Shadowrun Returns",
@@ -8116,6 +8566,12 @@
   "name": "Shapez 2: Factory",
   "year": 2026,
   "method": "exact"
+ },
+ "shardpunk verminfall": {
+  "key": "title:shardpunk verminfall",
+  "name": "Shardpunk: Verminfall",
+  "year": null,
+  "method": "unresolved"
  },
  "shards of order": {
   "key": "igdb:363332",
@@ -8267,6 +8723,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "silk collector tidy up the clothing store": {
+  "key": "igdb:420751",
+  "name": "Silk Collector: Tidy Up the Clothing Store!",
+  "year": 2026,
+  "method": "exact"
+ },
  "silver crow": {
   "key": "igdb:399018",
   "name": "The Silver Crow",
@@ -8345,6 +8807,12 @@
   "year": 2024,
   "method": "llm"
  },
+ "skelethrone the chronicles of ericona": {
+  "key": "igdb:228288",
+  "name": "Skelethrone: The Chronicles of Ericona",
+  "year": 2024,
+  "method": "exact"
+ },
  "skills and raids": {
   "key": "igdb:391920",
   "name": "Skills & Raids",
@@ -8355,6 +8823,12 @@
   "key": "igdb:111061",
   "name": "Skin Deep",
   "year": 2025,
+  "method": "exact"
+ },
+ "slaughter void": {
+  "key": "igdb:344076",
+  "name": "Slaughter Void",
+  "year": 2026,
   "method": "exact"
  },
  "slay the princess": {
@@ -8417,6 +8891,12 @@
   "year": 2022,
   "method": "exact"
  },
+ "sludge life": {
+  "key": "igdb:131705",
+  "name": "Sludge Life",
+  "year": 2020,
+  "method": "exact"
+ },
  "smash n grab": {
   "key": "igdb:361867",
   "name": "Smash 'N Grab",
@@ -8476,6 +8956,12 @@
   "name": "Some Puzzles",
   "year": null,
   "method": "unresolved"
+ },
+ "something is wrong with the library": {
+  "key": "igdb:422276",
+  "name": "Something Is Wrong With the Library",
+  "year": 2026,
+  "method": "exact"
  },
  "song of rats": {
   "key": "igdb:323072",
@@ -8727,6 +9213,12 @@
   "key": "igdb:152",
   "name": "Star Wars: Jedi Knight II - Jedi Outcast",
   "year": 2002,
+  "method": "exact"
+ },
+ "star wars jedi knight dark forces 2": {
+  "key": "igdb:150",
+  "name": "Star Wars: Jedi Knight - Dark Forces II",
+  "year": 1997,
   "method": "exact"
  },
  "star wars jedi survivor": {
@@ -9083,6 +9575,12 @@
   "year": 2021,
   "method": "exact"
  },
+ "suika games": {
+  "key": "igdb:221740",
+  "name": "Suika Game",
+  "year": 2021,
+  "method": "fuzzy"
+ },
  "suikoden i and 2 hd remaster gate rune and dunan unification wars": {
   "key": "igdb:217909",
   "name": "Suikoden I & II HD Remaster: Gate Rune and Dunan Unification Wars",
@@ -9099,6 +9597,12 @@
   "key": "igdb:261688",
   "name": "Summerhouse",
   "year": 2024,
+  "method": "exact"
+ },
+ "sunderfolk": {
+  "key": "igdb:319359",
+  "name": "Sunderfolk",
+  "year": 2025,
   "method": "exact"
  },
  "sundog frozen legacy": {
@@ -9515,6 +10019,12 @@
   "year": 2014,
   "method": "llm"
  },
+ "thief 2": {
+  "key": "igdb:1",
+  "name": "Thief II: The Metal Age",
+  "year": 2000,
+  "method": "exact"
+ },
  "thief 2 the metal age": {
   "key": "igdb:1",
   "name": "Thief II: The Metal Age",
@@ -9586,6 +10096,12 @@
   "name": "Timberborn",
   "year": 2026,
   "method": "exact"
+ },
+ "timebound": {
+  "key": "igdb:321635",
+  "name": "Timebound",
+  "year": null,
+  "method": "llm"
  },
  "tiny bookshop": {
   "key": "igdb:216718",
@@ -9724,6 +10240,12 @@
   "name": "Tomorrow Never Dies 64",
   "year": 2023,
   "method": "fuzzy"
+ },
+ "toonstruck": {
+  "key": "igdb:916",
+  "name": "Toonstruck",
+  "year": 1996,
+  "method": "exact"
  },
  "torment tides of numenera": {
   "key": "igdb:2004",
@@ -9893,6 +10415,12 @@
   "year": null,
   "method": "unresolved"
  },
+ "tropico": {
+  "key": "igdb:274",
+  "name": "Tropico",
+  "year": 2001,
+  "method": "llm"
+ },
  "troubleshooter abandoned children": {
   "key": "igdb:80002",
   "name": "Troubleshooter: Abandoned Children",
@@ -10013,6 +10541,12 @@
   "year": 1997,
   "method": "exact"
  },
+ "ultros": {
+  "key": "igdb:250626",
+  "name": "Ultros",
+  "year": 2024,
+  "method": "exact"
+ },
  "umamusume pretty derby": {
   "key": "igdb:97494",
   "name": "Umamusume: Pretty Derby",
@@ -10109,6 +10643,12 @@
   "year": 2019,
   "method": "exact"
  },
+ "urtuk the desolation": {
+  "key": "igdb:98073",
+  "name": "Urtuk: The Desolation",
+  "year": 2021,
+  "method": "exact"
+ },
  "vaethorn realm of legends": {
   "key": "title:vaethorn realm of legends",
   "name": "Vaethorn: Realm of Legends",
@@ -10199,6 +10739,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "victoria 3": {
+  "key": "igdb:148372",
+  "name": "Victoria 3",
+  "year": 2022,
+  "method": "exact"
+ },
  "videoverse": {
   "key": "igdb:213618",
   "name": "Videoverse",
@@ -10209,6 +10755,12 @@
   "key": "igdb:358537",
   "name": "Village in the Shade",
   "year": 2026,
+  "method": "exact"
+ },
+ "vintage story": {
+  "key": "igdb:69547",
+  "name": "Vintage Story",
+  "year": 2018,
   "method": "exact"
  },
  "virtua fighter": {
@@ -10367,6 +10919,12 @@
   "year": 2004,
   "method": "exact"
  },
+ "warhammer 40 000 dawn of war 4": {
+  "key": "igdb:361859",
+  "name": "Warhammer 40,000: Dawn of War IV",
+  "year": 2026,
+  "method": "exact"
+ },
  "warhammer 40 000 dawn of war remastered": {
   "key": "title:warhammer 40 000 dawn of war remastered",
   "name": "Warhammer 40,000: Dawn of War Remastered",
@@ -10478,6 +11036,12 @@
  "whisker wanderlust the wondrous journey": {
   "key": "igdb:349100",
   "name": "Whisker Wanderlust: The Wondrous Journey",
+  "year": 2025,
+  "method": "exact"
+ },
+ "whiskerwood": {
+  "key": "igdb:309324",
+  "name": "Whiskerwood",
   "year": 2025,
   "method": "exact"
  },
@@ -10809,6 +11373,12 @@
   "key": "igdb:211507",
   "name": "Zefyr: A Thief's Melody",
   "year": 2025,
+  "method": "exact"
+ },
+ "zero parades": {
+  "key": "igdb:361880",
+  "name": "Zero Parades: For Dead Spies",
+  "year": 2026,
   "method": "exact"
  },
  "zero parades for dead spies": {
