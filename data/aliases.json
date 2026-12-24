@@ -95,6 +95,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "a building full of cats": {
+  "key": "igdb:199237",
+  "name": "A Building Full of Cats",
+  "year": 2022,
+  "method": "exact"
+ },
  "a castle full of cats": {
   "key": "igdb:210901",
   "name": "A Castle Full of Cats",
@@ -269,6 +275,12 @@
   "year": 1991,
   "method": "exact"
  },
+ "aerofly fs 4": {
+  "key": "igdb:204985",
+  "name": "Aerofly FS 4 Flight Simulator",
+  "year": 2022,
+  "method": "llm"
+ },
  "aeromachina": {
   "key": "igdb:331613",
   "name": "Aeromachina",
@@ -358,6 +370,12 @@
   "name": "Alan Wake II",
   "year": 2023,
   "method": "llm"
+ },
+ "alan wake 2 night springs": {
+  "key": "igdb:273996",
+  "name": "Alan Wake II: Night Springs",
+  "year": 2024,
+  "method": "exact"
  },
  "alan wake 2 the lake house": {
   "key": "igdb:273997",
@@ -454,6 +472,12 @@
   "name": "American Truck Simulator",
   "year": 2016,
   "method": "exact"
+ },
+ "american truck simulator ford trucks pack": {
+  "key": "igdb:356896",
+  "name": "American Truck Simulator: Ford Car Pack",
+  "year": 2026,
+  "method": "llm"
  },
  "amerzone": {
   "key": "igdb:289353",
@@ -683,6 +707,12 @@
   "year": 2011,
   "method": "exact"
  },
+ "atomfall": {
+  "key": "igdb:305159",
+  "name": "Atomfall",
+  "year": 2025,
+  "method": "exact"
+ },
  "atomic heart": {
   "key": "igdb:76747",
   "name": "Atomic Heart",
@@ -782,6 +812,12 @@
  "ballionaire": {
   "key": "igdb:274333",
   "name": "Ballionaire",
+  "year": 2024,
+  "method": "exact"
+ },
+ "banishers ghosts of new eden": {
+  "key": "igdb:228539",
+  "name": "Banishers: Ghosts of New Eden",
   "year": 2024,
   "method": "exact"
  },
@@ -911,6 +947,12 @@
   "year": 2020,
   "method": "llm"
  },
+ "beamng drive": {
+  "key": "igdb:17131",
+  "name": "BeamNG.drive",
+  "year": 2015,
+  "method": "exact"
+ },
  "beautiful desolation": {
   "key": "igdb:56914",
   "name": "Beautiful Desolation",
@@ -1037,6 +1079,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "blood mall retaped": {
+  "key": "igdb:400039",
+  "name": "Blood Mall: Retaped",
+  "year": 2026,
+  "method": "exact"
+ },
  "blood of dawnwalker": {
   "key": "igdb:282831",
   "name": "The Blood of Dawnwalker",
@@ -1077,6 +1125,12 @@
   "key": "igdb:119228",
   "name": "Book of Hours",
   "year": 2023,
+  "method": "exact"
+ },
+ "boomerang fu": {
+  "key": "igdb:111529",
+  "name": "Boomerang Fu",
+  "year": 2020,
   "method": "exact"
  },
  "borderlands": {
@@ -1253,6 +1307,12 @@
   "year": 2023,
   "method": "llm"
  },
+ "call of duty modern warfare 4": {
+  "key": "igdb:403310",
+  "name": "Call of Duty: Modern Warfare 4",
+  "year": 2026,
+  "method": "llm"
+ },
  "call the exterminator": {
   "key": "igdb:388654",
   "name": "Call the Exterminator",
@@ -1421,6 +1481,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "chroma zero": {
+  "key": "igdb:319356",
+  "name": "Chroma Zero",
+  "year": 2024,
+  "method": "exact"
+ },
  "chronicles of riddick assault on dark athena": {
   "key": "igdb:433",
   "name": "The Chronicles of Riddick: Assault on Dark Athena",
@@ -1473,6 +1539,12 @@
   "key": "igdb:866",
   "name": "Sid Meier's Civilization V",
   "year": 2010,
+  "method": "exact"
+ },
+ "civilization 6": {
+  "key": "igdb:19130",
+  "name": "Sid Meier's Civilization VI",
+  "year": 2016,
   "method": "exact"
  },
  "clair obscur expedition 33": {
@@ -1755,6 +1827,12 @@
   "key": "igdb:11049",
   "name": "Crawl",
   "year": 2017,
+  "method": "llm"
+ },
+ "crawler": {
+  "key": "igdb:166933",
+  "name": "Crawler",
+  "year": 2021,
   "method": "llm"
  },
  "crazy machines": {
@@ -2237,6 +2315,12 @@
   "year": 1995,
   "method": "llm"
  },
+ "descent freespace the great war": {
+  "key": "igdb:669",
+  "name": "Descent: Freespace - The Great War",
+  "year": 1998,
+  "method": "exact"
+ },
  "desktop explorer": {
   "key": "igdb:275251",
   "name": "Desktop Explorer",
@@ -2555,6 +2639,12 @@
   "year": 2025,
   "method": "llm"
  },
+ "doom the golden souls 2": {
+  "key": "igdb:140497",
+  "name": "Doom: The Golden Souls 2",
+  "year": 2018,
+  "method": "exact"
+ },
  "doomrl": {
   "key": "igdb:79379",
   "name": "DRL",
@@ -2733,6 +2823,12 @@
   "key": "igdb:279374",
   "name": "Duck Detective: The Secret Salami",
   "year": 2024,
+  "method": "exact"
+ },
+ "dude theft wars": {
+  "key": "igdb:96569",
+  "name": "Dude Theft Wars",
+  "year": 2018,
   "method": "exact"
  },
  "due process": {
@@ -3123,6 +3219,12 @@
   "key": "igdb:325646",
   "name": "Escape Simulator 2",
   "year": 2025,
+  "method": "exact"
+ },
+ "esoteric ebb": {
+  "key": "igdb:213016",
+  "name": "Esoteric Ebb",
+  "year": 2026,
   "method": "exact"
  },
  "eternal darkness sanity s requiem": {
@@ -3629,6 +3731,12 @@
   "year": null,
   "method": "unresolved"
  },
+ "finding teddy": {
+  "key": "igdb:16775",
+  "name": "Finding Teddy",
+  "year": 2013,
+  "method": "exact"
+ },
  "fire emblem": {
   "key": "igdb:1439",
   "name": "Fire Emblem",
@@ -3693,6 +3801,12 @@
   "key": "igdb:270226",
   "name": "Flappy Bird",
   "year": 2014,
+  "method": "llm"
+ },
+ "flashback": {
+  "key": "igdb:236148",
+  "name": "Flashback",
+  "year": 2023,
   "method": "llm"
  },
  "flight simulator 2": {
@@ -3778,6 +3892,12 @@
   "name": "The Forest",
   "year": null,
   "method": "unresolved"
+ },
+ "forever ago": {
+  "key": "igdb:136299",
+  "name": "Forever Ago",
+  "year": 2026,
+  "method": "exact"
  },
  "forspoken": {
   "key": "igdb:134583",
@@ -4193,6 +4313,12 @@
   "year": 2006,
   "method": "llm"
  },
+ "gothic remake": {
+  "key": "igdb:148227",
+  "name": "Gothic 1 Remake",
+  "year": 2026,
+  "method": "exact"
+ },
  "gown of wallwaker": {
   "key": "title:gown of wallwaker",
   "name": "The Gown of Wallwaker",
@@ -4420,6 +4546,24 @@
   "name": "Hades II",
   "year": 2025,
   "method": "llm"
+ },
+ "halcyon 6 classic edition": {
+  "key": "title:halcyon 6 classic edition",
+  "name": "Halcyon 6: Classic Edition",
+  "year": null,
+  "method": "unresolved"
+ },
+ "halcyon 6 lightspeed edition": {
+  "key": "igdb:90955",
+  "name": "Halcyon 6: Starbase Commander Lightspeed Edition",
+  "year": 2017,
+  "method": "llm"
+ },
+ "halcyon 6 starbase commander": {
+  "key": "igdb:18858",
+  "name": "Halcyon 6: Starbase Commander",
+  "year": 2016,
+  "method": "exact"
  },
  "half life": {
   "key": "igdb:231",
@@ -5021,6 +5165,12 @@
   "year": 2027,
   "method": "exact"
  },
+ "insanely twisted shadow planet": {
+  "key": "igdb:6168",
+  "name": "Insanely Twisted Shadow Planet",
+  "year": 2011,
+  "method": "exact"
+ },
  "inscryption": {
   "key": "igdb:139090",
   "name": "Inscryption",
@@ -5139,6 +5289,12 @@
   "key": "igdb:72767",
   "name": "Jagged Alliance 3",
   "year": 2023,
+  "method": "exact"
+ },
+ "jones in the fast lane": {
+  "key": "igdb:7473",
+  "name": "Jones in the Fast Lane",
+  "year": 1990,
   "method": "exact"
  },
  "journey": {
@@ -5344,6 +5500,12 @@
   "name": "Kingdom, Dungeon, and Hero",
   "year": 2024,
   "method": "exact"
+ },
+ "kingdom hearts": {
+  "key": "igdb:1219",
+  "name": "Kingdom Hearts",
+  "year": 2002,
+  "method": "llm"
  },
  "kingdom rush": {
   "key": "igdb:6005",
@@ -5693,6 +5855,12 @@
   "year": null,
   "method": "exact"
  },
+ "lichdom battlemage": {
+  "key": "igdb:7443",
+  "name": "Lichdom: Battlemage",
+  "year": 2014,
+  "method": "exact"
+ },
  "lies of p": {
   "key": "igdb:148241",
   "name": "Lies of P",
@@ -5710,6 +5878,12 @@
   "name": "Lil Gator Game",
   "year": 2022,
   "method": "exact"
+ },
+ "limbo": {
+  "key": "igdb:1331",
+  "name": "Limbo",
+  "year": 2010,
+  "method": "llm"
  },
  "limbo of the lost": {
   "key": "igdb:50390",
@@ -5770,6 +5944,12 @@
   "name": "Logbook: Beneath the Storm",
   "year": 2026,
   "method": "exact"
+ },
+ "logic grid puzzles": {
+  "key": "igdb:358039",
+  "name": "Logic Grid Puzzle",
+  "year": null,
+  "method": "fuzzy"
  },
  "lonestar": {
   "key": "igdb:264933",
@@ -6107,6 +6287,12 @@
   "year": 2012,
   "method": "exact"
  },
+ "maybe i ll go to the beach": {
+  "key": "igdb:426205",
+  "name": "Maybe... I'll Go to the Beach",
+  "year": 2026,
+  "method": "exact"
+ },
  "mdk 2": {
   "key": "igdb:29768",
   "name": "MDK 2 HD",
@@ -6183,6 +6369,12 @@
   "key": "igdb:406341",
   "name": "The Message From Deep Space",
   "year": 2026,
+  "method": "exact"
+ },
+ "metal garden": {
+  "key": "igdb:333894",
+  "name": "Metal Garden",
+  "year": 2025,
   "method": "exact"
  },
  "metal gear solid 5 the phantom pain": {
@@ -6311,6 +6503,12 @@
   "year": 2020,
   "method": "llm"
  },
+ "microsoft flight simulator 2024": {
+  "key": "igdb:252830",
+  "name": "Microsoft Flight Simulator 2024",
+  "year": 2024,
+  "method": "exact"
+ },
  "midnight fight express": {
   "key": "igdb:138244",
   "name": "Midnight Fight Express",
@@ -6388,6 +6586,12 @@
   "name": "Minecraft Jam 2",
   "year": null,
   "method": "unresolved"
+ },
+ "mingle": {
+  "key": "igdb:214416",
+  "name": "Mingle",
+  "year": 2021,
+  "method": "exact"
  },
  "mini metro": {
   "key": "igdb:7767",
@@ -6593,6 +6797,12 @@
   "year": 2008,
   "method": "exact"
  },
+ "mountain": {
+  "key": "igdb:11736",
+  "name": "Mountain",
+  "year": 2014,
+  "method": "exact"
+ },
  "mouseward": {
   "key": "igdb:372356",
   "name": "Mouseward",
@@ -6676,6 +6886,12 @@
   "name": "Narco",
   "year": null,
   "method": "unresolved"
+ },
+ "narita boy": {
+  "key": "igdb:27409",
+  "name": "Narita Boy",
+  "year": 2021,
+  "method": "exact"
  },
  "natural selection 2": {
   "key": "igdb:1335",
@@ -6863,6 +7079,12 @@
   "year": 2024,
   "method": "exact"
  },
+ "no time for rest": {
+  "key": "title:no time for rest",
+  "name": "No Time for Rest",
+  "year": null,
+  "method": "unresolved"
+ },
  "nobody wants to die": {
   "key": "igdb:290911",
   "name": "Nobody Wants to Die",
@@ -6951,6 +7173,12 @@
   "key": "igdb:358535",
   "name": "Octopath Traveler 0",
   "year": 2025,
+  "method": "exact"
+ },
+ "octopath traveler 2": {
+  "key": "igdb:217554",
+  "name": "Octopath Traveler II",
+  "year": 2023,
   "method": "exact"
  },
  "oeuf": {
@@ -7132,6 +7360,12 @@
   "name": "Out Run",
   "year": null,
   "method": "unresolved"
+ },
+ "out there edition": {
+  "key": "igdb:36127",
+  "name": "Out There: Omega Edition",
+  "year": 2015,
+  "method": "exact"
  },
  "outcast": {
   "key": "igdb:827",
@@ -7403,6 +7637,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "pico 8 advent calendar 2026": {
+  "key": "title:pico 8 advent calendar 2026",
+  "name": "Pico-8 Advent Calendar 2026",
+  "year": null,
+  "method": "unresolved"
+ },
  "piece and quiet": {
   "key": "igdb:430769",
   "name": "Piece and Quiet: A Stained Glass Restoration",
@@ -7438,6 +7678,12 @@
   "name": "Pistol Whip",
   "year": 2019,
   "method": "exact"
+ },
+ "pitfall": {
+  "key": "igdb:5411",
+  "name": "Pitfall!",
+  "year": 1982,
+  "method": "llm"
  },
  "pixelpuzzle": {
   "key": "title:pixelpuzzle",
@@ -7793,6 +8039,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "rebel galaxy outlaw": {
+  "key": "igdb:107318",
+  "name": "Rebel Galaxy Outlaw",
+  "year": 2020,
+  "method": "exact"
+ },
  "rebel transmute": {
   "key": "igdb:128766",
   "name": "Rebel Transmute",
@@ -7827,6 +8079,12 @@
   "key": "igdb:152247",
   "name": "Redfall",
   "year": 2023,
+  "method": "exact"
+ },
+ "refunct": {
+  "key": "igdb:13542",
+  "name": "Refunct",
+  "year": 2015,
   "method": "exact"
  },
  "reigns": {
@@ -8579,6 +8837,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "she remembered caterpillars": {
+  "key": "igdb:26808",
+  "name": "She Remembered Caterpillars",
+  "year": 2017,
+  "method": "exact"
+ },
  "sheepo": {
   "key": "igdb:132631",
   "name": "Sheepo",
@@ -8801,6 +9065,12 @@
   "year": 2024,
   "method": "exact"
  },
+ "skeal": {
+  "key": "igdb:185682",
+  "name": "Skeal",
+  "year": 2014,
+  "method": "exact"
+ },
  "skelethrone": {
   "key": "igdb:228288",
   "name": "Skelethrone: The Chronicles of Ericona",
@@ -9017,6 +9287,12 @@
   "year": 2026,
   "method": "exact"
  },
+ "space invaders": {
+  "key": "igdb:3601",
+  "name": "Space Invaders",
+  "year": 1978,
+  "method": "llm"
+ },
  "space manager": {
   "key": "igdb:423039",
   "name": "Space Manager",
@@ -9051,6 +9327,12 @@
   "key": "igdb:244582",
   "name": "Space Travellers",
   "year": null,
+  "method": "exact"
+ },
+ "spaceventure": {
+  "key": "igdb:63497",
+  "name": "SpaceVenture",
+  "year": 2025,
   "method": "exact"
  },
  "spec ops the line": {
@@ -9340,6 +9622,12 @@
   "name": "Starship EVO",
   "year": 2020,
   "method": "exact"
+ },
+ "starshipevo": {
+  "key": "title:starshipevo",
+  "name": "StarshipEVO",
+  "year": null,
+  "method": "unresolved"
  },
  "startron": {
   "key": "igdb:333022",
@@ -9827,6 +10115,12 @@
   "year": 2009,
   "method": "exact"
  },
+ "tales of the neon sea": {
+  "key": "igdb:95992",
+  "name": "Tales of the Neon Sea",
+  "year": 2019,
+  "method": "exact"
+ },
  "talos principle": {
   "key": "igdb:7386",
   "name": "The Talos Principle",
@@ -9850,6 +10144,12 @@
   "name": "Tangle Tower",
   "year": 2019,
   "method": "exact"
+ },
+ "tarnished mirror": {
+  "key": "igdb:433152",
+  "name": "Thief: The Tarnished Mirror",
+  "year": 2026,
+  "method": "llm"
  },
  "tavern master": {
   "key": "igdb:148900",
@@ -10049,6 +10349,12 @@
   "year": 2026,
   "method": "llm"
  },
+ "thief the dark project": {
+  "key": "igdb:2",
+  "name": "Thief: The Dark Project",
+  "year": 1998,
+  "method": "exact"
+ },
  "thief the dark project remastered": {
   "key": "igdb:405156",
   "name": "Thief: The Dark Project Remastered",
@@ -10115,11 +10421,23 @@
   "year": 2022,
   "method": "exact"
  },
+ "titan quest 2": {
+  "key": "igdb:261146",
+  "name": "Titan Quest II",
+  "year": 2025,
+  "method": "exact"
+ },
  "titanfall 2": {
   "key": "igdb:17447",
   "name": "Titanfall 2",
   "year": 2016,
   "method": "llm"
+ },
+ "titanium court": {
+  "key": "igdb:384358",
+  "name": "Titanium Court",
+  "year": 2026,
+  "method": "exact"
  },
  "to the moon": {
   "key": "igdb:339932",
@@ -10337,6 +10655,12 @@
   "year": 2002,
   "method": "exact"
  },
+ "touhou lost branch of legend": {
+  "key": "igdb:208635",
+  "name": "Touhou: Lost Branch of Legend",
+  "year": 2026,
+  "method": "exact"
+ },
  "townscaper": {
   "key": "igdb:135789",
   "name": "Townscaper",
@@ -10377,6 +10701,12 @@
   "key": "igdb:3022",
   "name": "Transistor",
   "year": 2014,
+  "method": "exact"
+ },
+ "transmissions element 120": {
+  "key": "igdb:35389",
+  "name": "Transmissions: Element 120",
+  "year": 2016,
   "method": "exact"
  },
  "transport fever 2": {
@@ -10805,6 +11135,12 @@
   "year": 2025,
   "method": "exact"
  },
+ "voidwrought": {
+  "key": "igdb:288487",
+  "name": "Voidwrought",
+  "year": 2024,
+  "method": "exact"
+ },
  "voivod the nuclear warrior": {
   "key": "igdb:339785",
   "name": "Voivod: The Nuclear Warrior",
@@ -10822,6 +11158,12 @@
   "name": "VRChat",
   "year": 2017,
   "method": "exact"
+ },
+ "walk of life": {
+  "key": "igdb:346648",
+  "name": "Walk of Life",
+  "year": 2026,
+  "method": "llm"
  },
  "walking dead": {
   "key": "igdb:1871",
@@ -10943,6 +11285,12 @@
   "year": 2023,
   "method": "exact"
  },
+ "warhammer 40 000 rogue trader season pass 1": {
+  "key": "title:warhammer 40 000 rogue trader season pass 1",
+  "name": "Warhammer 40,000: Rogue Trader - Season Pass 1",
+  "year": null,
+  "method": "unresolved"
+ },
  "warhammer 40 000 space marine 2": {
   "key": "igdb:185252",
   "name": "Warhammer 40,000: Space Marine II",
@@ -11050,6 +11398,18 @@
   "name": "Who Summoned It?",
   "year": 2026,
   "method": "exact"
+ },
+ "wicked seed": {
+  "key": "igdb:338693",
+  "name": "Wicked Seed",
+  "year": 2026,
+  "method": "exact"
+ },
+ "wide dark": {
+  "key": "title:wide dark",
+  "name": "Wide Dark",
+  "year": null,
+  "method": "unresolved"
  },
  "wildermyth": {
   "key": "igdb:83504",
@@ -11243,6 +11603,12 @@
   "year": 2018,
   "method": "exact"
  },
+ "xanadu next": {
+  "key": "igdb:6296",
+  "name": "Xanadu Next",
+  "year": 2005,
+  "method": "exact"
+ },
  "xcom": {
   "key": "title:xcom",
   "name": "XCOM",
@@ -11367,6 +11733,12 @@
   "key": "igdb:229176",
   "name": "Ys X: Nordics",
   "year": 2023,
+  "method": "exact"
+ },
+ "zachtronics solitaire collection": {
+  "key": "igdb:214973",
+  "name": "The Zachtronics Solitaire Collection",
+  "year": 2022,
   "method": "exact"
  },
  "zefyr a thief s melody": {

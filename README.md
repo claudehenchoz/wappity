@@ -1,7 +1,7 @@
 # rps-games
 
 <!-- library:start -->
-**Latest thread:** [#412 · 12 Dec 2026](library/weeks/2026-12-12-412.md) — Thief: The Dark Project Remastered, Exodus, Grand Theft Auto VI, Queen's Domain, Euro Truck Simulator 2
+**Latest thread:** [#413 · 19 Dec 2026](library/weeks/2026-12-19-413.md) — Grand Theft Auto VI, Peak, Path of Exile 2, Clive Barker's Undying, Mingle
 
 **Library:** [Last 3 months](library/last-3-months.md) · [Interactive chart](https://claudehenchoz.github.io/wappity/) · [All weeks](library/index.md)
 

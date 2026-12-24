@@ -2,6 +2,7 @@
 
 [Last 3 months](last-3-months.md)
 
+- [#413 · 19 Dec 2026](weeks/2026-12-19-413.md) — 177 comments · Grand Theft Auto VI, Peak, Path of Exile 2
 - [#412 · 12 Dec 2026](weeks/2026-12-12-412.md) — 159 comments · Thief: The Dark Project Remastered, Exodus, Grand Theft Auto VI
 - [#411 · 5 Dec 2026](weeks/2026-12-05-411.md) — 159 comments · Grand Theft Auto VI, Thief: The Dark Project Remastered, Grand Theft Auto IV
 - [#410 · 28 Nov 2026](weeks/2026-11-28-410.md) — 165 comments · Grand Theft Auto VI, Cyberpunk 2077, The Legend of Zelda: Ocarina of Time
