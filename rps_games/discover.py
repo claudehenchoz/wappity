@@ -34,7 +34,8 @@ def list_threads(months_back: int, today: date | None = None) -> list[ThreadLink
             r = http.get(f"{BASE}/archive/{y}/{m:02d}")
             if r.status_code == 404:  # month not started / no archive yet
                 continue
-            r.raise_for_status()
+            if not r.ok:
+                raise RuntimeError(f"HTTP {r.status_code} for {r.url}")
             for match in URL_RE.finditer(r.text):
                 url = match.group(0)
                 found[url] = ThreadLink(url, int(match.group(1)) if match.group(1) else None)
